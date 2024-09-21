@@ -42,6 +42,7 @@ The Medkit icon on an actor's title bar opens the actor Medkit, which gives an o
 
 ### With DDBI
 Chris's Premades was design with DDBI in mind. CPR is best used in conjunction with DDBI and importing characters through it from DDB.<br>
+
 _For Characters:_ On the D&D Beyond Importer pop-up window, on the `Active Effects` tab, enable `Use effects from Chris's Premades module?`. This will automatically replace features included in the module.<br>
   
 _For Monsters:_ ***This feature is currently not included in the v12 version of CPR*** In the compendiums sidebar tab, on the DDB Muncher popup window, enable `Use effects from Chris's Premades module?...`. This will automatically replace monster features when munching them. You will need to Spell Munch before Monster Munch to include those features.<br>
