@@ -17,4 +17,4 @@ _Workflow Settings -> QuickSettings -> **Full Automation: As few button presses 
 Dynamic effects using Active Effects (DAE):
 - Display results of inline rolls: **true** _This setting is STRONGLY recommended so that features that use DAE's inline rolling will actually display_
   
-Once you have your settings ready, check the [home page](https://github.com/chrisk123999/chris-premades/wiki) of the CPR wiki for information on how the module functions. For more information of CPR's own settings, see [CPR's settings](https://github.com/chrisk123999/chris-premades/wiki/settings)
+Once you have your settings ready, check the [home page](https://github.com/chrisk123999/chris-premades/wiki) of the CPR wiki for information on how the module functions. For more information of CPR's own settings, see [CPR's settings](https://github.com/chrisk123999/chris-premades/wiki/Info#settings)
