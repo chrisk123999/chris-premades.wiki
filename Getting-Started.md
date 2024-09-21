@@ -18,3 +18,32 @@ Dynamic effects using Active Effects (DAE):
 - Display results of inline rolls: **true** _This setting is STRONGLY recommended so that features that use DAE's inline rolling will actually display_
   
 Once you have your settings ready, check the [home page](https://github.com/chrisk123999/chris-premades/wiki) of the CPR wiki for information on how the module functions. For more information of CPR's own settings, see [CPR's settings](https://github.com/chrisk123999/chris-premades/wiki/Info#settings)
+
+## How to use the Module
+### For Individual Items
+The easiest way to use a CPR automation on an individual item is to go through the item's Medkit. The first time and item is "Medkitted", it's name must be an _exact_ match to the item in CPR's compendiums. This means the name must be in English, spelled correctly, and using the name as formatted by DDBI. Some items vary between the included SRD compendiums and DDBI's importing of items. CPR's items go off the DDBI imported names.
+
+// Image of unmedkitted item
+
+// Image of item medkit with dropdown
+
+This item has a yellow-colored Medkit because there is an automation available to apply. Clicking it will show the item Medkit, with a dropdown to select available automations matching the item's name. Clicking the Apply button will apply the automation to the item, and will add the Configuration tab to the Medkit for applicable items.<br>
+
+// Image of config tab
+
+The configuration tab of an item will have categories of customization options for an item. Most of these will be cosmetic, such as animations or Summons' names. Any options that change the functioning of an automation are considered "Homebrew" customizations and are a different permission level, set in the general settings menu of CPR. Players without permissions to change automations or configurations will be able to view them, but the inputs they do not have permission for will be disabled.<br>
+
+Once the item has its automation applied, most automations will work without any further set up required. However, some automations may need compendium options to be selected in the CPR settings. CPR uses it's own API to function, and thus will not display any on use item or on use actor macros. As long as the Medkit is the intended color, the automation is applied.<br>
+
+### On an Actor
+The Medkit icon on an actor's title bar opens the actor Medkit, which gives an overview of the automations on an actor. This Medkit does not include any configuration options. Clicking the Update button will apply automations according to the priorities in CPR's Additional Compendiums setting, or will update the current automation on an item. A Summary tab will then display with the updated items and their sources.
+
+// Image of actor medkit with all 3, tooltip on one of them?
+
+### With DDBI
+Chris's Premades was design with DDBI in mind. CPR is best used in conjunction with DDBI and importing characters through it from DDB.<br>
+_For Characters:_ On the D&D Beyond Importer pop-up window, on the `Active Effects` tab, enable `Use effects from Chris's Premades module?`. This will automatically replace features included in the module.<br>
+  
+_For Monsters:_ ***This feature is currently not included in the v12 version of CPR*** In the compendiums sidebar tab, on the DDB Muncher popup window, enable `Use effects from Chris's Premades module?...`. This will automatically replace monster features when munching them. You will need to Spell Munch before Monster Munch to include those features.<br>
+
+_A Note on Compendiums:_ CPR has multiple automations which require pulling items from specified compendiums. These are best fulfilled with compendiums created by DDBI. Munching Items, Spells, and Monsters is highly recommended, as items imported by DDBI are the standard that CPR is developed off of, and will work best with.
