@@ -46,4 +46,14 @@ _For Characters:_ On the D&D Beyond Importer pop-up window, on the `Active Effec
   
 _For Monsters:_ ***This feature is currently not included in the v12 version of CPR*** In the compendiums sidebar tab, on the DDB Muncher popup window, enable `Use effects from Chris's Premades module?...`. This will automatically replace monster features when munching them. You will need to Spell Munch before Monster Munch to include those features.<br>
 
-_A Note on Compendiums:_ CPR has multiple automations which require pulling items from specified compendiums. These are best fulfilled with compendiums created by DDBI. Munching Items, Spells, and Monsters is highly recommended, as items imported by DDBI are the standard that CPR is developed off of, and will work best with.
+_A Note on Compendiums:_ CPR has multiple automations which require pulling items from specified compendiums. These are best fulfilled with compendiums created by DDBI. Munching Items, Spells, and Monsters is highly recommended, as items imported by DDBI are the standard that CPR is developed off of, and will work best with.<br>
+  
+## Compendiums Settings
+
+// Image of the Compendiums menu?
+ 
+One last thing to check before diving into using CPR's automated items is the **Compendium Options** menu in the CPR settings. It is a good idea to look at each of the settings in here to confirm they are using your preferred compendiums. It is recommended to use munched compendiums from DDBI, CPR is tested with items formatted from DDBI.<br>
+
+// Image of a spells list journal entry
+
+The Class Spell List setting requires a journal with Spell List type pages. This must either be created by hand or imported from the SRD compendiums. Keep in mind the SRD compendium will not have non-automated spells linked to them and will not include non-srd spells. These journal page types need to have the same `Identifier` as the relevant class. You can then drag in spells from a compendium to add to the spell list. It is recommended to use DDBI munched spells.
