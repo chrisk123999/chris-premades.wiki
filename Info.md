@@ -2,84 +2,84 @@
 Chris's Premades is an extensive module with many settings for optional features. Most of these settings you should turn on _as needed_ and there are settings that you should not turn on unless you know what they are and that you want to use them. Please _do not_ turn on every setting, this will only cause you more confusion and more time spent troubleshooting. All settings have a brief description in the menus. Further clarification for certain settings is listed here.
   
 ## General Settings
-- 3rd Party Content, this allows the Medkit to pull from 3rd party and Homebrew compendiums from CPR and supported premade modules.
-- Check for Updates, checks for a CPR update daily upon GM login and creates a chat message with details.
-- Medkit Apply Automation Permissions, lowest user ranking that can select and apply different automations in the Medkit.
-- Medkit Configuration Permissions, lowest user ranking that can configure automations in the Medkit. These options are often cosmetic, such as animations or Summon's names.
-- Medkit Configure Homebrew Permissions, lowest user ranking that can configure homebrew customizations in the Medkit. These options often edit the functioning of the feature, such as changing damage type.
-- Medkit Update Automation Permissions, lowest user ranking that can update the currently selected automation in the Medkit.
+- `3rd Party Content` - this allows the Medkit to pull from 3rd party and Homebrew compendiums from CPR and supported premade modules.
+- `Check for Updates` - checks for a CPR update daily upon GM login and creates a chat message with details.
+- `Medkit Apply Automation Permissions` - lowest user ranking that can select and apply different automations in the Medkit.
+- `Medkit Configuration Permission`s - lowest user ranking that can configure automations in the Medkit. These options are often cosmetic, such as animations or Summon's names.
+- `Medkit Configure Homebrew Permissions` - lowest user ranking that can configure homebrew customizations in the Medkit. These options often edit the functioning of the feature, such as changing damage type.
+- `Medkit Update Automation Permissions` - lowest user ranking that can update the currently selected automation in the Medkit.
   
 ## Dialog Options
-- Hide Names, enabling this option will hide enemy names in dialogs, such as target selection dialogs for multi-target features.
+- `Hide Names` - enabling this option will hide enemy names in dialogs, such as target selection dialogs for multi-target features.
   
 ## User Interface Settings
-- Automatic Effect Descriptions, effects without descriptions will automatically be filled in from the origin item.
-- Chat Card Tweak, only critical hits and fumbles will have colored attack rolls. Reload required after disabling.
-- Configure Status Icon Images, configures the status effect icon images preferences, which will be applied when the Replace Status Icons setting is enabled. Defaults are what DFred's CE previously had. The available statuses include ones added by other modules.
-- Disable Non-Condition Status Effects, all core non-condition status effects will be removed. These include: 'bleeding', 'burrowing', 'cursed', 'ethereal', 'flying', 'hovering', 'marked', 'sleeping', 'transformed', 'hiding', 'stable', 'surprised', 'silenced', and 'dodging'.
-- Enable Effect Interface, adds a sidebar tab for Active Effects. Reload required after enabling.
-- Enable Macro Interface, adds a sidebar tab for Macros. Reload required after enabling.
-- Hidden Compendium Folders, selected compendium folders will not be displayed in the compendiums tab.
-- Hidden Compendiums, selected compendiums will not be displayed in the compendiums tab.
-- Hide NPC Effect Descriptions, when enabled, the Automatic Effect Description setting will not apply for NPC created effects.
-- Replace Status Icons, status icons will be replaced by what is set in the Configure Status Icon Images.
-- Select Tool Everywhere, the select tool is available in more places. Reload required after enabling. Incompatible with the Select Tool Everywhere module and Bailey Wiki Mass Edit module.
-- Temporary Effects HUD, adds temporary effects to the status effect token HUD.
+- `Automatic Effect Descriptions` - effects without descriptions will automatically be filled in from the origin item.
+- `Chat Card Tweak` - only critical hits and fumbles will have colored attack rolls. Reload required after disabling.
+- `Configure Status Icon Images` - configures the status effect icon images preferences, which will be applied when the Replace Status Icons setting is enabled. Defaults are what DFred's CE previously had. The available statuses include ones added by other modules.
+- `Disable Non-Condition Status Effects` - all core non-condition status effects will be removed. These include: 'bleeding', 'burrowing', 'cursed', 'ethereal', 'flying', 'hovering', 'marked', 'sleeping', 'transformed', 'hiding', 'stable', 'surprised', 'silenced', and 'dodging'.
+- `Enable Effect Interface` - adds a sidebar tab for Active Effects. Reload required after enabling.
+- `Enable Macro Interface` - adds a sidebar tab for Macros. Reload required after enabling.
+- `Hidden Compendium Folders` - selected compendium folders will not be displayed in the compendiums tab.
+- `Hidden Compendiums` - selected compendiums will not be displayed in the compendiums tab.
+- `Hide NPC Effect Descriptions` - when enabled, the Automatic Effect Description setting will not apply for NPC created effects.
+- `Replace Status Icons` - status icons will be replaced by what is set in the Configure Status Icon Images.
+- `Select Tool Everywhere` - the select tool is available in more places. Reload required after enabling. Incompatible with the Select Tool Everywhere module and Bailey Wiki Mass Edit module.
+- `Temporary Effects HUD` - adds temporary effects to the status effect token HUD.
   
 ## Compendium Options
-- Additional Compendiums, select additional compendiums to be used by the medkit and adjust their priority. Lower number for higher priority.
-- Class Spell List Journal, filters for a journal page type Spell List. Used for automations which need a class's spell list, such as the Cardomancer Feat. Must be made manually or imported from the SRD compendium, keep in mind the SRD pages won't have non-SRD spells which would need to be manually added.
-- Item Compendium, used for automations which require duplicating or selecting regular items, such as Create Pact Weapon. Ideally should point to your D&D Beyond item compendium.
-- Macro Compendium, used to overwrite or add additional macros to the CPR API. Please see documentation on how to use this (WIP).
-- Monster Compendium, used for automations which require monster actors, such as Wildshape. Ideally should point to your D&D Beyond monster compendium.
-- Spell Compendium, used for automations which add predetermined spells, such as magic items that add spells. Ideally should point to your D&D Beyond spells compendium.
+- `Additional Compendiums` - select additional compendiums to be used by the medkit and adjust their priority. Lower number for higher priority.
+- `Class Spell List Journal` - filters for a journal page type Spell List. Used for automations which need a class's spell list, such as the Cardomancer Feat. Must be made manually or imported from the SRD compendium, keep in mind the SRD pages won't have non-SRD spells which would need to be manually added.
+- `Item Compendium` - used for automations which require duplicating or selecting regular items, such as Create Pact Weapon. Ideally should point to your D&D Beyond item compendium.
+- `Macro Compendium` - used to overwrite or add additional macros to the CPR API. Please see documentation on how to use this (WIP).
+- `Monster Compendium` - used for automations which require monster actors, such as Wildshape. Ideally should point to your D&D Beyond monster compendium.
+- `Spell Compendium` - used for automations which add predetermined spells, such as magic items that add spells. Ideally should point to your D&D Beyond spells compendium.
   
 ## Game Mechanic Options
-- Add Actions to Tokens, will add generic actions to specific types of actors when the token is placed on the canvas.
-- Apply Midi-QOL Condition Effects, will automatically add relevant midi flags to conditions, such as advantage/disadvantage flags and ability fail flags.
-- Condition Resistance and Vulnerability, enables automation of advantage or disadvantage on saving throws against specific conditions for automations, such as Fey Ancestry.
-- Disable Special Effects, will prevent the blinded and invisible conditions from applying visual effects, as to not affect player's actual vision or ability to target.
-- Display Nested Conditions, will make nested conditions visible. For Example: Paralyzed will also visibly add Incapacitated.
-- Firearm Support, adds a base item type for Firearms from Critical Role's Gunslinger Class.
-- Player Selects Conjures, allows the player instead of the GM to select which creatures are conjured.
-- Sync Actor and Token Size, effects that change an actor's size will also change the toke size on the canvas.
-- Update Companion Initiative, automatically set companion's initiative to just after player's initiative when rolled.
-- Update Summon Initiative, automatically set summon's initiative to just after player's initiative when rolled.
+- `Add Actions to Tokens` - will add generic actions to specific types of actors when the token is placed on the canvas.
+- `Apply Midi-QOL Condition Effects` - will automatically add relevant midi flags to conditions, such as advantage/disadvantage flags and ability fail flags.
+- `Condition Resistance and Vulnerability` - enables automation of advantage or disadvantage on saving throws against specific conditions for automations, such as Fey Ancestry.
+- `Disable Special Effects` - will prevent the blinded and invisible conditions from applying visual effects, as to not affect player's actual vision or ability to target.
+- `Display Nested Conditions` - will make nested conditions visible. For Example: Paralyzed will also visibly add Incapacitated.
+- `Firearm Support` - adds a base item type for Firearms from Critical Role's Gunslinger Class.
+- `Player Selects Conjures` - allows the player instead of the GM to select which creatures are conjured.
+- `Sync Actor and Token Size` - effects that change an actor's size will also change the toke size on the canvas.
+- `Update Companion Initiative` - automatically set companion's initiative to just after player's initiative when rolled.
+- `Update Summon Initiative` - automatically set summon's initiative to just after player's initiative when rolled.
   
 ## Module Integration
-- Automated Animations: Colorize Titlebar Icon, A-A titlebar icon will be recolored based on the configuration status.
-- Automated Animations: Play Sounds, items that have A-A disabled will still play sounds setup in the A-A Automatic Recognition menu.
-- Build-A-Bonus: Colorize Titlebar Icon, BaB titlebar icon will be recolored if a bonus is on the item or effect.
-- Build-A-Bonus: Overlapping Spell Effects, BaB aura bonuses will respect overlapping spell effect and combining game effect rules.
-- Dice So Nice: Damage Rolls, DSN damage roll animations will be delated until after all damage roll macros are complete, this means added dice will be displayed.
-- Dynamic Active Effects: Colorize Titlebar Icon, DAE titlebar icon will be recolored if an effect is on the item.
-- Epic Rolls, certain macros will use Epic Rolls when possible.
-- Gambit's Premades, include homebrew and/or 3rd party content through the medkits.
-- Midi Item Showcase Community, include homebrew and/or unearthed arcana through the medkits.
-- Spotlight Omnisearch: Summons, adds a feature to use Spotlight Omnisearch to summon creatures from your monster compendium. Reload required after enabling.
-- Visual Active Effects: Buttons, certain macros will add buttons to the VAE interface.
+- `Automated Animations: Colorize Titlebar Icon` - A-A titlebar icon will be recolored based on the configuration status.
+- `Automated Animations: Play Sounds` - items that have A-A disabled will still play sounds setup in the A-A Automatic Recognition menu.
+- `Build-A-Bonus: Colorize Titlebar Icon` - BaB titlebar icon will be recolored if a bonus is on the item or effect.
+- `Build-A-Bonus: Overlapping Spell Effects` - BaB aura bonuses will respect overlapping spell effect and combining game effect rules.
+- `Dice So Nice: Damage Rolls` - DSN damage roll animations will be delated until after all damage roll macros are complete, this means added dice will be displayed.
+- `Dynamic Active Effects: Colorize Titlebar Icon` - DAE titlebar icon will be recolored if an effect is on the item.
+- `Epic Rolls` - certain macros will use Epic Rolls when possible.
+- `Gambit's Premades` - include homebrew and/or 3rd party content through the medkits.
+- `Midi Item Showcase Community` - include homebrew and/or unearthed arcana through the medkits.
+- `Spotlight Omnisearch: Summons` - adds a feature to use Spotlight Omnisearch to summon creatures from your monster compendium. Reload required after enabling.
+- `Visual Active Effects: Buttons` - certain macros will add buttons to the VAE interface.
   
 ## Homebrew Options
-- Exploding Heals, all healing roll formulas will automatically be adjusted to explode.
+- `Exploding Heals` - all healing roll formulas will automatically be adjusted to explode.
 - TO BE ADDED - BG3 weapon action options
   
 ## Manual Rolls
-- Manual Rolls, replaces the core roll resolver with CPR's and enables it for all dice denominations. CPR's roll resolver takes a total instead of individual dice results, it will also group together damage rolls to one dialog.
-- Manual Rolls Inclusion, what actor's rolls should be prompted for.
-- Manual Rolls Users, configure which users use Manual Rolls. Roll dialogs are sent to the client which initiated the roll.
-- Prompt on Miss, prompt for manual rolls for damage even on missed attacks. Otherwise, damage will auto-roll according to relevant Midi-QOL settings.
-- Prompt on No Data, prompt for rolls with no roll data, likely a chat command roll or used in a macro to determine a random outcome.
+- `Manual Rolls` - replaces the core roll resolver with CPR's and enables it for all dice denominations. CPR's roll resolver takes a total instead of individual dice results` - it will also group together damage rolls to one dialog.
+- `Manual Rolls Inclusion` - what actor's rolls should be prompted for.
+- `Manual Rolls Users` - configure which users use Manual Rolls. Roll dialogs are sent to the client which initiated the roll.
+- `Prompt on Miss` - prompt for manual rolls for damage even on missed attacks. Otherwise, damage will auto-roll according to relevant Midi-QOL settings.
+- `Prompt on No Data` - prompt for rolls with no roll data, likely a chat command roll or used in a macro to determine a random outcome.
   
 ## Character Backup
-- Actor Backup Compendium, selects the compendium where actor backups are stored
-- Automatic Character Backups, player owned characters will have a copy saved to the specified backup compendium at specified intervals.
-- Backup Frequency, how often the automatic backups should be made.
-- Backup Retention, how long backup characters are kept before automatic deletion.
-- Make A Backup, this button will run the function to make a backup on click.
+- `Actor Backup Compendium` - selects the compendium where actor backups are stored
+- `Automatic Character Backups` - player owned characters will have a copy saved to the specified backup compendium at specified intervals.
+- `Backup Frequency` - how often the automatic backups should be made.
+- `Backup Retention` - how long backup characters are kept before automatic deletion.
+- `Make A Backup` - this button will run the function to make a backup on click.
 
 ## Help
-- Tour Features, this button will start a guided tour of Chris's Premades.
-- Open Troubleshooter, this button will run the CPR troubleshooter.
+- `Tour Features` - this button will start a guided tour of Chris's Premades.
+- `Open Troubleshooter` - this button will run the CPR troubleshooter.
 
 # Coloration Guide
 CPR's medkit icon will be colored on Items and Effects. There are settings for integration in the Module Integration menu of the CPR settings for the icons of Automated Animations, Build-A-Bonus, and DAE to be colorized as well.
