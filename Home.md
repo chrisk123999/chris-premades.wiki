@@ -5,19 +5,47 @@ Chris's Premades is a collection of automated items including spells, class feat
 ## The Medkit 
 Chris's Premades adds a button to the title bars of Actor and Item sheets to use to apply automations and configure available settings for those automations. The Item's Medkit allows for customization, the Actor's Medkit provides a quick way to apply or update available automations according to set settings.
 
+### On Items
 ![ItemTitlebarMedkit](https://github.com/user-attachments/assets/57bf66d8-fcf5-4937-92cc-e9916da4834f)
 
-The Medkit on an Item Sheet's title bar will be colored based on it's status. Clicking it will open up the Item Medkit.
+The Medkit on an Item Sheet's title bar will be colored based on it's status. Clicking it will open up the Item Medkit.<br>
 
 ![ItemMedkitInfo](https://github.com/user-attachments/assets/00c26323-e9d2-4b7e-af85-26f5a9307a69)
 
-The Medkit will show information about the item, if there's an available automation, if it is up to date, and allows you to choose which automation is applied.
-// Actor medkit info will go here
+The Medkit will show information about the item, if there's an available automation, if it is up to date, and allows you to choose which automation is applied.<br>
+The Medkit has multiple tabs which are different depending on the item. All items will have the info tab, items with configuration options will have a Configuration tab as well.<br>
+Once an item has an automation applied, that item can be renamed, such as for translations, and will retain its ability to be updated. Item descriptions and flavor info will not be changed when an automation is applied or updated.<br>
+Items on NPCs will have a Generic Features tab, this is where generic monster features can be added and customized to suit a variety of monster features.
+
+### On Actors
+
+// Image of a titlebar i guess?
+
+The Medkit on an Actor's title bar will open the Actor Medkit. The title bar icon on an actor's sheet will not be colored.
+
+// Actor medkit image here
+
+The actor Medkit allows the mass application and updating of automations. Automations will be applied by their priority in the Additional Compendiums setting dialog. If an item has a differently selected automation, that will take priority.<br>
+The actor Medkit also shows the amount of up to date, available, and out of date automations on an actor. Hovering over each box will show what the sources are.<br>
+When the update button is clicked and the update is successful, a Summary tab will be shown with what automations were added or updated and what their sources are.<br>
+Automations that don't have versioning, such as those from a personal override compendium, will always show as available and always be re-applied when the update button is clicked.
 
 ## The Compendiums
-// Something something if you don't want to use the medkit, the available automation from CPR are there
+
+All automated items, including spells, feats, and items, are included in CPR's pack data, which you can see as compendiums in the compendium tab.
+
+// Image of the CPR compendiums
+
+This is where you can access every CPR item without using the medkit. Keep in mind these items will not have descriptions, so it is typically better to use the medkit on items with their descriptions already filled out.
 
 ## The Settings
-// Something something read before you click, more info will be in a separate page
 
-// Other pages will include the coloring guide, a step by step to applying automations, info about troubleshooting and recommended settings, info on the extensions, what's available and what they do, documentation on CPR's macro API, converting CPR's macros.
+Chris's Premades has a lot of settings, most of them are for optional additional features that do not interact with item automations. Every setting has a brief description of what it does, however more info can be found [here](https://github.com/chrisk123999/chris-premades/wiki/Info#settings). It is recommended to turn on settings only as needed. Please do not turn on every setting without knowing what they add.
+
+## Next Steps
+
+These are the main places you will be interacting with Chris's Premades directly. To get set up for the first time, check the getting started guide [here](https://github.com/chrisk123999/chris-premades/wiki/Getting-Started).<br>
+
+Other clarifying info can be found on the [Info](https://github.com/chrisk123999/chris-premades/wiki/Info) page, such as what the medkit colors mean, descriptions of settings, and answers to frequently asked questions.<br>
+
+API Documentation for advanced users can be found here (no link yet WIP), along with a guide to modifying CPR's macros for yourself.<br>
