@@ -1,4 +1,4 @@
-### Quick Links
+### Quick Links:
 [Chris's Premades Discord](https://discord.gg/BumxBcQDrT)<br>
 [Foundry VTT Discord](https://discord.gg/foundryvtt)<br>
 [Posney's Foundry Automation Discord](https://discord.gg/Xd4NEvw5d7)<br>
