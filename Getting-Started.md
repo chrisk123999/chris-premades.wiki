@@ -53,7 +53,7 @@ _A Note on Compendiums:_ CPR has multiple automations which require pulling item
 
 // Image of the Compendiums menu?
  
-One last thing to check before diving into using CPR's automated items is the **Compendium Options** menu in the CPR settings. It is a good idea to look at each of the settings in here to confirm they are using your preferred compendiums. It is recommended to use munched compendiums from DDBI, CPR is tested with items formatted from DDBI.<br>
+One last thing to check before diving into using CPR's automated items is the **Compendium Options** menu in the CPR settings. It is a good idea to look at each of the settings in here to confirm they are using your preferred compendiums. By default, it will select DDBI compendiums, and it is recommended to use munched compendiums from DDBI, CPR is tested with items formatted from DDBI.<br>
 
 // Image of a spells list journal entry
 
