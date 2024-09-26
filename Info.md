@@ -40,6 +40,7 @@ Chris's Premades is an extensive module with many settings for optional features
 - `Condition Resistance and Vulnerability` - enables automation of advantage or disadvantage on saving throws against specific conditions for automations, such as Fey Ancestry.
 - `Disable Special Effects` - will prevent the blinded and invisible conditions from applying visual effects, as to not affect player's actual vision or ability to target.
 - `Display Nested Conditions` - will make nested conditions visible. For Example: Paralyzed will also visibly add Incapacitated.
+- `DMG Cleave` - enables automation of the cleave mechanic from the 2014 DMG, Full Health option is RAW, Any Health means cleave can trigger from any health of target.
 - `Firearm Support` - adds a base item type for Firearms from Critical Role's Gunslinger Class.
 - `Player Selects Conjures` - allows the player instead of the GM to select which creatures are conjured.
 - `Sync Actor and Token Size` - effects that change an actor's size will also change the toke size on the canvas.
