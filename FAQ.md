@@ -16,7 +16,7 @@ Any spells/features with vision restriction work RAW mechanically. These automat
 
 ### This feature/spell should have an animation, but I'm not seeing it
 Any animations be Eskiemoh typically require JB2A Patreon and Jack Kerouac's animated spell effects. The latter must be manually installed with the manifest URL from Chris's fork, which is updated for v12;
-https://github.com/chrisk123999/animated-spell-effects-cartoon/releases/download/latest/module.json
+https://github.com/chrisk123999/animated-spell-effects-cartoon/releases/download/0.4.6/module.json
 
 ### Bardic Inspiration/Battle Master maneuvers/Arcane Jolt etc. tell me I need to set a scale:
 This typically only comes up for non-DDBI users. Scales must be set, according to the feature descriptions, on an actor's sheet. Edit the specific class/subclass, on the Advancement tab, click to toggle Configuration Disabled to enable configuration, and manually set up the scale. This must be named exactly.
