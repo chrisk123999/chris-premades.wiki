@@ -43,6 +43,8 @@ This is where you can access every CPR item without using the medkit. Keep in mi
 
 Chris's Premades has a lot of settings, most of them are for optional additional features that do not interact with item automations. Every setting has a brief description of what it does, however more info can be found [here](https://github.com/chrisk123999/chris-premades/wiki/Info#settings). It is recommended to turn on settings only as needed. Please do not turn on every setting without knowing what they add.
 
+![Settings](https://github.com/user-attachments/assets/c10dde33-1ec8-496e-93f7-e9212541c6ce)
+
 ## Next Steps
 
 These are the main places you will be interacting with Chris's Premades directly. To get set up for the first time, check the getting started guide [here](https://github.com/chrisk123999/chris-premades/wiki/Getting-Started).<br>
