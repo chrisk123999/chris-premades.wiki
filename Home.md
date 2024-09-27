@@ -6,11 +6,12 @@ Chris's Premades is a collection of automated items including spells, class feat
 Chris's Premades adds a button to the title bars of Actor and Item sheets to use to apply automations and configure available settings for those automations. The Item's Medkit allows for customization, the Actor's Medkit provides a quick way to apply or update available automations according to set settings.
 
 ### On Items
-![ItemTitlebarMedkit](https://github.com/user-attachments/assets/57bf66d8-fcf5-4937-92cc-e9916da4834f)
+
+![ItemTitlebar](https://github.com/user-attachments/assets/d6b96203-32af-4c0e-aedc-bbf6ae45f528)
 
 The Medkit on an Item Sheet's title bar will be colored based on it's status. Clicking it will open up the Item Medkit.<br>
 
-![ItemMedkitInfo](https://github.com/user-attachments/assets/00c26323-e9d2-4b7e-af85-26f5a9307a69)
+![Medkit](https://github.com/user-attachments/assets/b1538e34-fd37-4f3a-98d5-6cc6aef080a9)
 
 The Medkit will show information about the item, if there's an available automation, if it is up to date, and allows you to choose which automation is applied.<br>
 The Medkit has multiple tabs which are different depending on the item. All items will have the info tab, items with configuration options will have a Configuration tab as well.<br>
@@ -19,11 +20,11 @@ Items on NPCs will have a Generic Features tab, this is where generic monster fe
 
 ### On Actors
 
-// Image of a titlebar i guess?
+![ActorTitlebar](https://github.com/user-attachments/assets/23311faf-fac1-4e51-af9a-7abd2f3353d3)
 
 The Medkit on an Actor's title bar will open the Actor Medkit. The title bar icon on an actor's sheet will not be colored.
 
-// Actor medkit image here
+![ActorMedkit](https://github.com/user-attachments/assets/21224782-147a-44ef-94a9-054a29fd9e69)
 
 The actor Medkit allows the mass application and updating of automations. Automations will be applied by their priority in the Additional Compendiums setting dialog. If an item has a differently selected automation, that will take priority.<br>
 The actor Medkit also shows the amount of up to date, available, and out of date automations on an actor. Hovering over each box will show what the sources are.<br>
@@ -34,7 +35,7 @@ Automations that don't have versioning, such as those from a personal override c
 
 All automated items, including spells, feats, and items, are included in CPR's pack data, which you can see as compendiums in the compendium tab.
 
-// Image of the CPR compendiums
+![Compendiums](https://github.com/user-attachments/assets/cae1e456-c3cf-430e-9067-1f35167e5a38)
 
 This is where you can access every CPR item without using the medkit. Keep in mind these items will not have descriptions, so it is typically better to use the medkit on items with their descriptions already filled out.
 
