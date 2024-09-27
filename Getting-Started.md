@@ -51,10 +51,10 @@ _A Note on Compendiums:_ CPR has multiple automations which require pulling item
   
 ## Compendiums Settings
 
-![CompendiumMenu](https://github.com/user-attachments/assets/e2719543-d8e5-45c8-b8df-eb021cf78202)
- 
 One last thing to check before diving into using CPR's automated items is the **Compendium Options** menu in the CPR settings. It is a good idea to look at each of the settings in here to confirm they are using your preferred compendiums. By default, it will select DDBI compendiums, and it is recommended to use munched compendiums from DDBI, CPR is tested with items formatted from DDBI.<br>
 
-![SpellList](https://github.com/user-attachments/assets/b34a3892-011b-47a9-aadf-99a170cfce65)
+![CompendiumMenu](https://github.com/user-attachments/assets/e2719543-d8e5-45c8-b8df-eb021cf78202)
 
 The Class Spell List setting requires a journal with Spell List type pages. This must either be created by hand or imported from the SRD compendiums. Keep in mind the SRD compendium will not have non-automated spells linked to them and will not include non-srd spells. These journal page types need to have the same `Identifier` as the relevant class. You can then drag in spells from a compendium to add to the spell list. It is recommended to use DDBI munched spells.
+
+![SpellList](https://github.com/user-attachments/assets/b34a3892-011b-47a9-aadf-99a170cfce65)
