@@ -124,4 +124,5 @@ On an item on an NPC type actor, clicking the Medkit icon in the title bar of th
 
 ![GenericMonsterFeatureMedkit](https://github.com/user-attachments/assets/f5762b19-4c3c-421c-81b2-fc1740e41139)
 
-This tab has a multi-select input labeled "Generic Monster Features" that displays a drop-down of available generic monster features. When selected, these will appear above the drop down box. They can then be un-selected by clicking the x on the generic monster feature label. ***To apply, delete, or change the configuration of these features, click the "Apply" button***. 
+This tab has a multi-select input labeled "Generic Monster Features" that displays a drop-down of available generic monster features. When selected, these will appear above the drop down box. They can then be un-selected by clicking the x on the generic monster feature label. ***To apply, delete, or change the configuration of these features, click the "Apply" button***. Any edits made will also be saved when the "Confirm" button is clicked.<br>
+When a generic feature is applied that has configuration options, a fieldset will appear below the drop-down with inputs for the available options. Not all generic monster features will have configuration options. Many generic monster features will also use data, or simply run, the item that they are on.
