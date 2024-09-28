@@ -1,4 +1,9 @@
-## Quick Links:
+## [Home](https://github.com/chrisk123999/chris-premades/wiki)
+## [FAQ](https://github.com/chrisk123999/chris-premades/wiki/FAQ)
+## [Getting Started](https://github.com/chrisk123999/chris-premades/wiki/Getting-Started)
+## [Info](https://github.com/chrisk123999/chris-premades/wiki/Getting-Started)
+
+## Community Links:
 ### [Chris's Premades Discord](https://discord.gg/BumxBcQDrT)<br>
 ### [Foundry VTT Discord](https://discord.gg/foundryvtt)<br>
 ### [Posney's Foundry Automation Discord](https://discord.gg/Xd4NEvw5d7)<br>
