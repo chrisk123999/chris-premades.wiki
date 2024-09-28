@@ -105,14 +105,14 @@ Yellow: Disabled and an automatic recognition was found.<br>
 Orange: Enabled and no automatic recognition was found.<br>
   
 ## Build-A-Bonus:
-Green: A BaB is present on the item.
-Blue: A BaB is present on an effect of the item.
-Purple: A BaB is present on the item and on an effect of the item.
+Green: A BaB is present on the item.<br>
+Blue: A BaB is present on an effect of the item.<br>
+Purple: A BaB is present on the item and on an effect of the item.<br>
  
 ## DAE:
-Blue: An effect is present on a passive effect.
-Green: An effect is present on an active effect.
-Purple: An effect is present on an active and passive effect.
+Blue: An effect is present on a passive effect.<br>
+Green: An effect is present on an active effect.<br>
+Purple: An effect is present on an active and passive effect.<br>
 
 # Generic Features
 Many monster features are often very similar in how they function, and premade features for one monster have often been re-used for others. In v12, we have implemented a system of Generic Features, which can be customized in order to fit a variety of features that have the same mechanics.<br>
