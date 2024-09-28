@@ -8,5 +8,5 @@
 ### [Foundry VTT Discord](https://discord.gg/foundryvtt)<br>
 ### [Posney's Foundry Automation Discord](https://discord.gg/Xd4NEvw5d7)<br>
   
-Chris's [Kofi](https://ko-fi.com/chrisk123999) and [Patreon](https://patreon.com/user?u=19032031&utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=creatorshare_fan&utm_content=join_link)<br>
-Michael's [Kofi](https://ko-fi.com/hi25114)
+### Chris's [Kofi](https://ko-fi.com/chrisk123999) and [Patreon](https://patreon.com/user?u=19032031&utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=creatorshare_fan&utm_content=join_link)<br>
+### Michael's [Kofi](https://ko-fi.com/hi25114)
