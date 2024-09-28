@@ -111,3 +111,9 @@ Purple: A BaB is present on the item and on an effect of the item.
 Blue: An effect is present on a passive effect.
 Green: An effect is present on an active effect.
 Purple: An effect is present on an active and passive effect.
+
+# Generic Features
+
+![KeenSenses](https://github.com/user-attachments/assets/2870ae8e-4b8f-48c0-9274-b6297b4d401c)
+
+![GenericMonsterFeatureMedkit](https://github.com/user-attachments/assets/f5762b19-4c3c-421c-81b2-fc1740e41139)
