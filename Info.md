@@ -1,3 +1,5 @@
+_**This page provides more detailed information on some of Chris's Premades features, including: [Settings](https://github.com/chrisk123999/chris-premades/wiki/Info#settings), [Coloration Guide](https://github.com/chrisk123999/chris-premades/wiki/Info#coloration-guide), [Generic Features](https://github.com/chrisk123999/chris-premades/wiki/Info#generic-features)**_
+
 # Settings
 Chris's Premades is an extensive module with many settings for optional features. Most of these settings you should turn on _as needed_ and there are settings that you should not turn on unless you know what they are and that you want to use them. Please _do not_ turn on every setting, this will only cause you more confusion and more time spent troubleshooting. All settings have a brief description in the menus. Further clarification for certain settings is listed here.
   
@@ -113,7 +115,13 @@ Green: An effect is present on an active effect.
 Purple: An effect is present on an active and passive effect.
 
 # Generic Features
+Many monster features are often very similar in how they function, and premade features for one monster have often been re-used for others. In v12, we have implemented a system of Generic Features, which can be customized in order to fit a variety of features that have the same mechanics.<br>
+Currently, as of version 1.0, these features are not auto-applied, however the Medkit provides a simple UI to set them up. These features are not found in the compendiums. Instead, they will be configured via the Medkit on items on NPC actors only.
 
 ![GenericMonsterFeatureItem](https://github.com/user-attachments/assets/3e1aa2eb-cdec-4c79-84d1-21c75ac42fda)
 
+On an item on an NPC type actor, clicking the Medkit icon in the title bar of the item will open the Medkit, with a tab called "Generic Features".
+
 ![GenericMonsterFeatureMedkit](https://github.com/user-attachments/assets/f5762b19-4c3c-421c-81b2-fc1740e41139)
+
+This tab has a multi-select input labeled "Generic Monster Features" that displays a drop-down of available generic monster features. When selected, these will appear above the drop down box. They can then be un-selected by clicking the x on the generic monster feature label. ***To apply, delete, or change the configuration of these features, click the "Apply" button***. 
