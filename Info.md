@@ -19,22 +19,22 @@ Chris's Premades is an extensive module with many settings for optional features
 - `Chat Card Tweak` - only critical hits and fumbles will have colored attack rolls. Reload required after disabling.
 - `Configure Status Icon Images` - configures the status effect icon images preferences, which will be applied when the Replace Status Icons setting is enabled. Defaults are what DFred's CE previously had. The available statuses include ones added by other modules.
 - `Disable Non-Condition Status Effects` - all core non-condition status effects will be removed. These include: 'bleeding', 'burrowing', 'cursed', 'ethereal', 'flying', 'hovering', 'marked', 'sleeping', 'transformed', 'hiding', 'stable', 'surprised', 'silenced', and 'dodging'.
-- `Enable Effect Interface` - adds a sidebar tab for Active Effects. Reload required after enabling.
+- `Enable Effect Interface` - adds a sidebar tab for Active Effects, and associated API for applying stored effects. Reload required after enabling.
 - `Enable Macro Interface` - adds a sidebar tab for Macros. Reload required after enabling.
 - `Hidden Compendium Folders` - selected compendium folders will not be displayed in the compendiums tab.
 - `Hidden Compendiums` - selected compendiums will not be displayed in the compendiums tab.
 - `Hide NPC Effect Descriptions` - when enabled, the Automatic Effect Description setting will not apply for NPC created effects.
-- `Replace Status Icons` - status icons will be replaced by what is set in the Configure Status Icon Images.
+- `Replace Status Icons` - status icons will be replaced by what is set in the Configure Status Icon Images setting.
 - `Select Tool Everywhere` - the select tool is available in more places. Reload required after enabling. Incompatible with the Select Tool Everywhere module and Bailey Wiki Mass Edit module.
 - `Temporary Effects HUD` - adds temporary effects to the status effect token HUD.
   
 ## Compendium Options
-- `Additional Compendiums` - select additional compendiums to be used by the medkit and adjust their priority. Lower number for higher priority.
-- `Class Spell List Journal` - filters for a journal page type Spell List. Used for automations which need a class's spell list, such as the Cardomancer Feat. Must be made manually or imported from the SRD compendium, keep in mind the SRD pages won't have non-SRD spells which would need to be manually added.
-- `Item Compendium` - used for automations which require duplicating or selecting regular items, such as Create Pact Weapon. Ideally should point to your D&D Beyond item compendium.
+- `Additional Compendiums` - select additional compendiums to be used by the Medkit and adjust their priority. Lower number for higher priority.
+- `Class Spell List Journal` - filters for a journal page type Spell List. Used for automations which need a class's spell list, such as the Cardomancer Feat. Must be made manually or imported from the SRD compendium, keep in mind the SRD pages will have non-automated spells and won't have non-SRD spells, which would need to be manually added.
+- `Item Compendium` - used for automations which require duplicating or selecting regular items, such as Create Pact Weapon. Ideally, and by default, should point to your D&D Beyond item compendium.
 - `Macro Compendium` - used to overwrite or add additional macros to the CPR API. Please see documentation on how to use this (WIP).
-- `Monster Compendium` - used for automations which require monster actors, such as Wildshape. Ideally should point to your D&D Beyond monster compendium.
-- `Spell Compendium` - used for automations which add predetermined spells, such as magic items that add spells. Ideally should point to your D&D Beyond spells compendium.
+- `Monster Compendium` - used for automations which require monster actors, such as Wildshape. Ideally, and by default, should point to your D&D Beyond monster compendium.
+- `Spell Compendium` - used for automations which add predetermined spells, such as magic items that add spells. Ideally, and by default, should point to your D&D Beyond spells compendium. Spell munching with added automations enabled is recommended.
   
 ## Game Mechanic Options
 - `Add Actions to Tokens` - will add generic actions to specific types of actors when the token is placed on the canvas.
@@ -50,15 +50,15 @@ Chris's Premades is an extensive module with many settings for optional features
 - `Update Summon Initiative` - automatically set summon's initiative to just after player's initiative when rolled.
   
 ## Module Integration
-- `Automated Animations: Colorize Titlebar Icon` - A-A titlebar icon will be recolored based on the configuration status.
+- `Automated Animations: Colorize Title bar Icon` - A-A title bar icon will be recolored based on the configuration status.
 - `Automated Animations: Play Sounds` - items that have A-A disabled will still play sounds setup in the A-A Automatic Recognition menu.
-- `Build-A-Bonus: Colorize Titlebar Icon` - BaB titlebar icon will be recolored if a bonus is on the item or effect.
+- `Build-A-Bonus: Colorize Title bar Icon` - BaB title bar icon will be recolored if a bonus is on the item or effect.
 - `Build-A-Bonus: Overlapping Spell Effects` - BaB aura bonuses will respect overlapping spell effect and combining game effect rules.
 - `Dice So Nice: Damage Rolls` - DSN damage roll animations will be delated until after all damage roll macros are complete, this means added dice will be displayed.
-- `Dynamic Active Effects: Colorize Titlebar Icon` - DAE titlebar icon will be recolored if an effect is on the item.
+- `Dynamic Active Effects: Colorize Title bar Icon` - DAE title bar icon will be recolored if an effect is on the item.
 - `Epic Rolls` - certain macros will use Epic Rolls when possible.
-- `Gambit's Premades` - include homebrew and/or 3rd party content through the medkits.
-- `Midi Item Showcase Community` - include homebrew and/or unearthed arcana through the medkits.
+- `Gambit's Premades` - include homebrew and/or 3rd party content through the Medkits.
+- `Midi Item Showcase Community` - include homebrew and/or unearthed arcana through the Medkits.
 - `Spotlight Omnisearch: Summons` - adds a feature to use Spotlight Omnisearch to summon creatures from your monster compendium. Reload required after enabling.
 - `Visual Active Effects: Buttons` - certain macros will add buttons to the VAE interface.
   
@@ -85,7 +85,7 @@ Chris's Premades is an extensive module with many settings for optional features
 - `Open Troubleshooter` - this button will run the CPR troubleshooter.
 
 # Coloration Guide
-CPR's medkit icon will be colored on Items and Effects. There are settings for integration in the Module Integration menu of the CPR settings for the icons of Automated Animations, Build-A-Bonus, and DAE to be colorized as well.
+CPR's Medkit icon will be colored on Items and Effects. There are settings for integration in the Module Integration menu of the CPR settings for the icons of Automated Animations, Build-A-Bonus, and DAE to be colorized as well.
   
 ## Medkit:
 Red: Out of date CPR automation.<br>
