@@ -154,3 +154,16 @@ Currently Available Generic Monster Features, an example, and their configuratio
 - **Touch Damage** - Fire Elemental Fire Form
 
 # Manual Rolls
+CPR has several Manual Rolling settings that enable and specific what and when should get prompted for an input for a dice total. Enabling CPR's manual rolls replaces core's roll resolver, that is how foundry operates with custom roll resolvers. However, rolls that are not set to have a manual roll will get fulfilled through virtual dice instead.<br>
+
+// Screenshot of CPR attack roll resolver
+
+CPR's roll resolver has more information and components than the core resolver. CPR's will display the name of the actor and item associated with the roll when available. The main difference with our roll resolver is it takes a ***total*** as opposed to individual dice amounts. *However*, in situations where the dice values themselves do matter, the input also accepts a ***comma separated list*** (i.e. "1, 2, 3"). If you ever want to skip the manual entry, clicking "Submit" without having anything in any inputs will fulfill the roll virtually.<br>
+
+// Screenshot of CPR save resolver
+
+The dialog was designed with in-person play and speed in mind. When `attack` or `save` is found in the flavor of the dice roll, the dialog will have "Quick Buttons", which will let you quickly adjudicate a Fumble/Miss/Hit/Crit or a Fail/Success. Clicking these will check the dice target of the roll (hit or save threshold) and set the dice values to reach the desired outcome. Giving a total that reflects a fumble or critical will be properly reflected in the dice result.<br>
+
+// Screenshot of a CPR damage roll resolver
+
+The most unique part of CPR's roll resolver is how damage rolls are handled. With the core resolver, each part of the damage will be prompted separately, such that bonuses to damage will have their own dialog prompt. On the back end of the CPR Roll Resolver, all Damage type rolls are automatically rolled by the actual roll resolver, and later in the workflow once all damage bonuses are added, according to the CPR Manual Rolls settings, the damage rolls will be duplicated and fulfilled by a internal roll resolver, which will prompt for all the damage rolls at once with *totals separated by damage type*.
