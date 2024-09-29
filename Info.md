@@ -1,4 +1,4 @@
-_**This page provides more detailed information on some of Chris's Premades features, including: [Settings](https://github.com/chrisk123999/chris-premades/wiki/Info#settings), [Coloration Guide](https://github.com/chrisk123999/chris-premades/wiki/Info#coloration-guide), [Generic Features](https://github.com/chrisk123999/chris-premades/wiki/Info#generic-features)**_
+_**This page provides more detailed information on some of Chris's Premades features, including: [Settings](https://github.com/chrisk123999/chris-premades/wiki/Info#settings), [Coloration Guide](https://github.com/chrisk123999/chris-premades/wiki/Info#coloration-guide), [Generic Features](https://github.com/chrisk123999/chris-premades/wiki/Info#generic-features), [Manual Rolls](https://github.com/chrisk123999/chris-premades/wiki/Info#manual-rolls)**_
 
 # Settings
 Chris's Premades is an extensive module with many settings for optional features. Most of these settings you should turn on _as needed_ and there are settings that you should not turn on unless you know what they are and that you want to use them. Please _do not_ turn on every setting, this will only cause you more confusion and more time spent troubleshooting. All settings have a brief description in the menus. Further clarification for certain settings is listed here.
@@ -152,3 +152,5 @@ Currently Available Generic Monster Features, an example, and their configuratio
 - **Surprise Attack** - Bugbear Surprise Attack - *Formula, Use Dialog*
 - **Swarm Damage** - Swarm of Poisonous Snakes
 - **Touch Damage** - Fire Elemental Fire Form
+
+# Manual Rolls
