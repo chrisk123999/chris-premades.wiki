@@ -126,3 +126,29 @@ On an item on an NPC type actor, clicking the Medkit icon in the title bar of th
 
 This tab has a multi-select input labeled "Generic Monster Features" that displays a drop-down of available generic monster features. When selected, these will appear above the drop down box. They can then be un-selected by clicking the x on the generic monster feature label. ***To apply, delete, or change the configuration of these features, click the "Apply" button***. Any edits made will also be saved when the "Confirm" button is clicked.<br>
 When a generic feature is applied that has configuration options, a fieldset will appear below the drop-down with inputs for the available options. Not all generic monster features will have configuration options. Many generic monster features will also use data from, or simply run, the item that they are on.
+
+Currently Available Generic Monster Features, an example, and their configuration options:
+- **Ability Drain** - Shadow Strength Drain - *Formula, Expiration, Ability*
+- **Advantage Damage Bonus** - Shadow Demon Claws - *Formula*
+- **Aura Damage End of Turn** - Bodak Aura of Annihilation - *Distance, Immune Creature Types, Affects Allies*
+- **Auto Grapple** - Mind Flayer Tentacles - *Grapple Escape DC, Grants Disadvantage on Escape Checks*
+- **Berserk** - Clay Golem Berserk - *HP Threshold, Formula, Dice Roll Threshold*
+- **Damage on Turn Start** - Clockwork Defender Electrified Bite - *Optional Formula*
+- **Death Burst** - Magma Mephit - *Range*
+- **Engulf** TBD
+- **Enlarge** - Duergar Enlarge - *Double Damage Dice Instead of +1d4, Play Animation*
+- **Gaze** - Medusa Petrifying Gaze - *Distance, Can Avert Eyes, Averting Eyes Grants Creature Advantage*
+- **Immunity on Save** TBD
+- **Regeneration** - Troll Regeneration - *Bypass Damage Types, Damage Required to Kill when at 0hp, Dies At 0hp, Crits Bypass Regeneration, Show Icon*
+- **Keen Senses** - Vulture Keen Sight and Smell - *Hearing, Sight, Smell*
+- **Martial Advantage** - Hobgoblin Martial Advantage - *Formula, Automatically Use, Animation**
+- **Pack Tactics** - Kobold Pack Tactics
+- **Parry** - Knight Parry - *Formula, Show Roll*
+- **Reduce** - Duergar Mind Master Reduce - *Play Animation, 1 Damage Str Attacks, Dis on Str Attacks, Always Reduce to Tiny, +5 to AC and Stealth*
+- **Reduce Maximum HP** - Succubus Draining Kiss - *Damage Type that Reduces Health, Reduce by Roll, Expires on Short Rest, Expires on Long Rest, Reduce by Half of Damage
+- **Spell Turning** - Crag Cat Spell Turning - *Advantage on Saves, Target Caster on Success, Maximum Spell Level*
+- **Start of Turn Save** TBD
+- **Sunlight Sensitivity** - Kobold Sunlight Sensitivity - *Bright Light means Sunlight*
+- **Surprise Attack** - Bugbear Surprise Attack - *Formula, Use Dialog*
+- **Swarm Damage** - Swarm of Poisonous Snakes
+- **Touch Damage** - Fire Elemental Fire Form
