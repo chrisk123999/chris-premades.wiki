@@ -1,9 +1,8 @@
-_This page is a work in progress, it is not complete and not meant to be a full picture of the module yet_
-# What is Chris's Premades?
-Chris's Premades is a collection of automated items including spells, class features, monster features, etc., mechanics to make those possible, and quality-of-life based extensions for a high-automation Midi-QOL based D&D5e environment. There's three main places the module is interacted with from the user's perspective, the Medkit, the compendiums, and the Chris's Premades Module Settings.
+# What is Cauldron of Plentiful Resources?
+The Cauldron of Plentiful Resources is a collection of automated items including spells, class features, monster features, etc., mechanics to make those possible, and quality-of-life based extensions for a high-automation Midi-QOL based D&D5e environment. There's three main places the module is interacted with from the user's perspective, the Medkit, the compendiums, and the Cauldron of Plentiful Resources Module Settings.
 
 ## The Medkit 
-Chris's Premades adds a button to the title bars of Actor and Item sheets to use to apply automations and configure available settings for those automations. The Item's Medkit allows for customization, the Actor's Medkit provides a quick way to apply or update available automations according to set settings.
+Cauldron of Plentiful Resources adds a button to the title bars of Actor and Item sheets to use to apply automations and configure available settings for those automations. The Item's Medkit allows for customization, the Actor's Medkit provides a quick way to apply or update available automations according to set settings.
 
 ### On Items
 
@@ -37,18 +36,18 @@ All automated items, including spells, feats, and items, are included in CPR's p
 
 ![Compendiums](https://github.com/user-attachments/assets/cae1e456-c3cf-430e-9067-1f35167e5a38)
 
-This is where you can access every CPR item without using the medkit. Keep in mind these items will not have descriptions, so it is typically better to use the medkit on items with their descriptions already filled out.
+This is where you can access every CPR item without using the Medkit. Keep in mind these items will not have descriptions, so it is typically better to use the Medkit on items with their descriptions already filled out.
 
 ## The Settings
 
-Chris's Premades has a lot of settings, most of them are for optional additional features that do not interact with item automations. Every setting has a brief description of what it does, however more info can be found [here](https://github.com/chrisk123999/chris-premades/wiki/Info#settings). It is recommended to turn on settings only as needed. Please do not turn on every setting without knowing what they add.
+Cauldron of Plentiful Resources has a lot of settings, most of them are for optional additional features that do not interact with item automations. Every setting has a brief description of what it does, however more info can be found [here](https://github.com/chrisk123999/chris-premades/wiki/Info#settings). It is recommended to turn on settings only as needed. Please do not turn on every setting without knowing what they add.
 
 ![Settings](https://github.com/user-attachments/assets/c10dde33-1ec8-496e-93f7-e9212541c6ce)
 
 ## Next Steps
 
-These are the main places you will be interacting with Chris's Premades directly. To get set up for the first time, check the getting started guide [here](https://github.com/chrisk123999/chris-premades/wiki/Getting-Started).<br>
+These are the main places you will be interacting with Cauldron of Plentiful Resources directly. To get set up for the first time, check the getting started guide [here](https://github.com/chrisk123999/chris-premades/wiki/Getting-Started).<br>
 
-Other clarifying info can be found on the [Info](https://github.com/chrisk123999/chris-premades/wiki/Info) page, such as what the medkit colors mean, descriptions of settings, and answers to frequently asked questions.<br>
+Other clarifying info can be found on the [Info](https://github.com/chrisk123999/chris-premades/wiki/Info) page, such as what the Medkit colors mean, descriptions of settings, and answers to frequently asked questions.<br>
 
 API Documentation for advanced users can be found here (no link yet WIP), along with a guide to modifying CPR's macros for yourself.<br>
