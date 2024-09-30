@@ -1,7 +1,7 @@
-_**This page provides more detailed information on some of Chris's Premades features, including: [Settings](https://github.com/chrisk123999/chris-premades/wiki/Info#settings), [Coloration Guide](https://github.com/chrisk123999/chris-premades/wiki/Info#coloration-guide), [Generic Features](https://github.com/chrisk123999/chris-premades/wiki/Info#generic-features), [Manual Rolls](https://github.com/chrisk123999/chris-premades/wiki/Info#manual-rolls-1)**_
+_**This page provides more detailed information on some of Cauldron of Plentiful Resources features, including: [Settings](https://github.com/chrisk123999/chris-premades/wiki/Info#settings), [Coloration Guide](https://github.com/chrisk123999/chris-premades/wiki/Info#coloration-guide), [Generic Features](https://github.com/chrisk123999/chris-premades/wiki/Info#generic-features), [Manual Rolls](https://github.com/chrisk123999/chris-premades/wiki/Info#manual-rolls-1)**_
 
 # Settings
-Chris's Premades is an extensive module with many settings for optional features. Most of these settings you should turn on _as needed_ and there are settings that you should not turn on unless you know what they are and that you want to use them. Please _do not_ turn on every setting, this will only cause you more confusion and more time spent troubleshooting. All settings have a brief description in the menus. Further clarification for certain settings is listed here.
+Cauldron of Plentiful Resources is an extensive module with many settings for optional features. Most of these settings you should turn on _as needed_ and there are settings that you should not turn on unless you know what they are and that you want to use them. Please _do not_ turn on every setting, this will only cause you more confusion and more time spent troubleshooting. All settings have a brief description in the menus. Further clarification for certain settings is listed here.
   
 ## General Settings
 - `3rd Party Content` - this allows the Medkit to pull from 3rd party and Homebrew compendiums from CPR and supported premade modules.
@@ -81,7 +81,7 @@ Chris's Premades is an extensive module with many settings for optional features
 - `Make A Backup` - this button will run the function to make a backup on click.
 
 ## Help
-- `Tour Features` - this button will start a guided tour of Chris's Premades.
+- `Tour Features` - this button will start a guided tour of Cauldron of Plentiful Resources.
 - `Open Troubleshooter` - this button will run the CPR troubleshooter.
 
 # Coloration Guide
