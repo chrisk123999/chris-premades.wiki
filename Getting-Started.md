@@ -1,7 +1,7 @@
-# Getting Started with Chris's Premades for First-Time Users
+# Getting Started with Cauldron of Plentiful Resources for First-Time Users
   
 ## Installing Dependencies
-FoundryVTT should automatically ask if you want to install any missing dependencies when you install Chris's Premades for the first time. However, sometimes modules fail to install or are for a newer version of the D&D System or FoundryVTT than Chris's Premades supports. A list of required dependencies and their minimum versions can be found [here](https://github.com/chrisk123999/chris-premades#required-modules).
+FoundryVTT should automatically ask if you want to install any missing dependencies when you install Cauldron of Plentiful Resources for the first time. However, sometimes modules fail to install or are for a newer version of the D&D System or FoundryVTT than Cauldron of Plentiful Resources supports. A list of required dependencies and their minimum versions can be found [here](https://github.com/chrisk123999/chris-premades#required-modules).
   
 _This is the most common issue with enabling the module_
   
@@ -41,7 +41,7 @@ The Medkit icon on an actor's title bar opens the actor Medkit, which gives an o
 ![ActorMedkitTooltip](https://github.com/user-attachments/assets/2e767749-484e-4e84-acca-ddcb8774aa00)
 
 ### With DDBI
-Chris's Premades was design with DDBI in mind. CPR is best used in conjunction with DDBI and importing characters through it from DDB.<br>
+Cauldron of Plentiful Resources was design with DDBI in mind. CPR is best used in conjunction with DDBI and importing characters through it from DDB.<br>
 
 _For Characters:_ On the D&D Beyond Importer pop-up window, on the `Active Effects` tab, enable `Use effects from Chris's Premades module?`. This will automatically replace features included in the module.<br>
   
