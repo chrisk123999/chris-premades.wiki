@@ -9,7 +9,7 @@ CPR 1.0.x supports a maximum version of the D&D system of 3.3.1. Some required m
 * Tidy 5e Sheets 5.7.5: https://github.com/kgar/foundry-vtt-tidy-5e-sheets/releases/download/v5.7.5/module.json
 
 ### The "CPR - Descriptions" journal is blank:
-This is intentional. Features do not come with descriptions in CPR due to copyright. You can manually fill these out and they will be added to warpgate mutations and items that are created in a macro. This includes features on summon creatures, and added features during a spell such as dragon's breath.
+This is intentional. Features do not come with descriptions in CPR due to copyright. You can manually fill these out and they will be added to items that are created in a macro. This includes features on summon creatures, added features during a spell such as dragon's breath, among others.
 
 ### This spell doesn't block player vision but it should (Darkness, Fog cloud, etc.):
 Any spells/features with vision restriction work RAW mechanically. These automations are not intended to restrict player's vision. CPR automations are intended for RAW mechanics, not player visuals. These spells do have a configuration option to "Use Real Darkness" which will use darkness source light source, which will block vision.
