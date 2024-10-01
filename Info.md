@@ -63,8 +63,10 @@ Cauldron of Plentiful Resources is an extensive module with many settings for op
 - `Visual Active Effects: Buttons` - certain macros will add buttons to the VAE interface.
   
 ## Homebrew Options
+- `Baldur's Gate 3 Uses` - Maximum uses per short rest for a given weapon action.
+- `Baldur's Gate 3 Weapon Actions` - BG3 style weapon actions will be added to actors when items are equipped. Mostly uses info from the BG3 wiki and interpretation of the in-game mechanics.
+- `Configure Baldur's Gate 3 Weapon Actions` - Configure which weapon actions will be added for which Base Item types.
 - `Exploding Heals` - all healing roll formulas will automatically be adjusted to explode.
-- `Baulder's Gate 3 Weapon Actions` - BG3 style weapon actions will be added to actors when items are equipped. Mostly uses info from the BG3 wiki and interpretation of the in-game mechanics.
   
 ## Manual Rolls
 - `Manual Rolls` - replaces the core roll resolver with CPR's and enables it for all dice denominations. CPR's roll resolver takes a total instead of individual dice results` - it will also group together damage rolls to one dialog.
