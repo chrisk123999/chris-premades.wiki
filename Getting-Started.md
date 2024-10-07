@@ -49,12 +49,14 @@ _For Monsters:_ ***This feature is currently not included in the v12 version of 
 
 _A Note on Compendiums:_ CPR has multiple automations which require pulling items from specified compendiums. These are best fulfilled with compendiums created by DDBI. Munching Items, Spells, and Monsters is highly recommended, as items imported by DDBI are the standard that CPR is developed off of, and will work best with.<br>
   
+## General Settings
+  
+Most settings here will be on by default and won't necessarily need to be changed. However, the Class Spell List setting needs to be set up in order for features that use spells lists to work. The Class Spell List setting requires a single journal with Spell List type pages. This must either be created by hand or imported from the SRD compendiums. Keep in mind the SRD compendium will not have non-automated spells linked to them and will not include non-srd spells. These journal pages each need to have the same `Identifier` as the relevant class. You can then drag in spells from a compendium to add to the spell list. It is recommended to use DDBI munched spells. This journal must be kept in the sidebar.
+
+![SpellList](https://github.com/user-attachments/assets/b34a3892-011b-47a9-aadf-99a170cfce65)
+
 ## Compendiums Settings
 
 One last thing to check before diving into using CPR's automated items is the **Compendium Options** menu in the CPR settings. It is a good idea to look at each of the settings in here to confirm they are using your preferred compendiums. By default, it will select DDBI compendiums, and it is recommended to use munched compendiums from DDBI, CPR is tested with items formatted from DDBI.<br>
 
 ![CompendiumMenu](https://github.com/user-attachments/assets/e2719543-d8e5-45c8-b8df-eb021cf78202)
-
-The Class Spell List setting requires a single journal with Spell List type pages. This must either be created by hand or imported from the SRD compendiums. Keep in mind the SRD compendium will not have non-automated spells linked to them and will not include non-srd spells. These journal pages each need to have the same `Identifier` as the relevant class. You can then drag in spells from a compendium to add to the spell list. It is recommended to use DDBI munched spells. This journal must be kept in the sidebar.
-
-![SpellList](https://github.com/user-attachments/assets/b34a3892-011b-47a9-aadf-99a170cfce65)
