@@ -51,7 +51,11 @@ _A Note on Compendiums:_ CPR has multiple automations which require pulling item
   
 ## General Settings
   
-Most settings here will be on by default and won't necessarily need to be changed. However, the Class Spell List setting needs to be set up in order for features that use spells lists to work. The Class Spell List setting requires a single journal with Spell List type pages. This must either be created by hand or imported from the SRD compendiums. Keep in mind the SRD compendium will not have non-automated spells linked to them and will not include non-srd spells. These journal pages each need to have the same `Identifier` as the relevant class. You can then drag in spells from a compendium to add to the spell list. It is recommended to use DDBI munched spells. This journal must be kept in the sidebar.
+Most settings here will be on by default and won't necessarily need to be changed. However, the Class Spell List setting needs to be set up in order for features that use spells lists to work.
+  
+### Class Spell List
+  
+The Class Spell List setting requires a single journal with Spell List type pages. This must either be created by hand or imported from the SRD compendiums. Keep in mind the SRD compendium will not have non-automated spells linked to them and will not include non-srd spells. These journal pages each need to have the same `Identifier` as the relevant class. You can then drag in spells from a compendium to add to the spell list. It is recommended to use DDBI munched spells. This journal must be kept in the sidebar.
 
 ![SpellList](https://github.com/user-attachments/assets/b34a3892-011b-47a9-aadf-99a170cfce65)
 
