@@ -7,6 +7,7 @@ CPR 1.0.x supports a maximum version of the D&D system of 3.3.1. Some required m
 * DDB-Importer 5.2.36: https://github.com/MrPrimate/ddb-importer/releases/download/5.2.36/module.json
 * Rest Recovery 1.17.1: https://github.com/roth-michael/FoundryVTT-RestRecovery/releases/download/1.17.1/module.json
 * Tidy 5e Sheets 5.7.5: https://github.com/kgar/foundry-vtt-tidy-5e-sheets/releases/download/v5.7.5/module.json
+* Automated Animations 4.2.80: https://github.com/otigon/automated-jb2a-animations/releases/download/4.2.80/module.json
 
 ### The "CPR - Descriptions" journal is blank:
 This is intentional. Features do not come with descriptions in CPR due to copyright. You can manually fill these out and they will be added to items that are created in a macro. This includes features on summon creatures, added features during a spell such as dragon's breath, among others.
