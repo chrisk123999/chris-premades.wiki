@@ -1,5 +1,5 @@
 ### I can't enable the module due to issues in required dependencies:
-CPR 1.0.x supports a maximum version of the D&D system of 3.3.1:. Some required modules for CPR may no longer support 3.3.1 in their newest versions:
+CPR 1.0.x supports a maximum version of the D&D system of 3.3.1:
 * D&D System 3.3.1: https://github.com/foundryvtt/dnd5e/releases/download/release-3.3.1/system.json
   
 *Some modules may no longer support 3.3.1 in their newest versions, so the most recent compatible version will not be the same as the most recent release, like the following (not dependencies, but often used alongside CPR):*
