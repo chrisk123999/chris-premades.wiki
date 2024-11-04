@@ -4,9 +4,8 @@ CPR 1.0.x supports a maximum version of the D&D system of 3.3.1:
   
 *Some modules may no longer support 3.3.1 in their newest versions, so the most recent compatible version will not be the same as the most recent release, like the following (not dependencies, but often used alongside CPR):*
 * DDB-Importer 5.2.36: https://github.com/MrPrimate/ddb-importer/releases/download/5.2.36/module.json
-* Rest Recovery 1.17.1: https://github.com/roth-michael/FoundryVTT-RestRecovery/releases/download/1.17.1/module.json
+* Rest Recovery 1.17.2: https://github.com/roth-michael/FoundryVTT-RestRecovery/releases/download/1.17.1/module.json
 * Tidy 5e Sheets 5.7.5: https://github.com/kgar/foundry-vtt-tidy-5e-sheets/releases/download/v5.7.5/module.json
-* Automated Animations 4.2.80: https://github.com/otigon/automated-jb2a-animations/releases/download/4.2.80/module.json
 * Build-A-Bonus 12.1.4: https://github.com/krbz999/babonus/releases/download/v12.1.4/module.json
 
 ### The "CPR - Descriptions" journal is blank:
