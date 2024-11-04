@@ -1,12 +1,11 @@
 ### I can't enable the module due to issues in required dependencies:
-CPR 1.0.x supports a maximum version of the D&D system of 3.3.1:
+CPR 1.0.x supports a maximum D&D system version of 3.3.1, which must be installed by manifest URL:
 * D&D System 3.3.1: https://github.com/foundryvtt/dnd5e/releases/download/release-3.3.1/system.json
   
-*Some modules may no longer support 3.3.1 in their newest versions, so the most recent compatible version will not be the same as the most recent release, like the following (not dependencies, but often used alongside CPR):*
+*Some compatible modules may no longer support 3.3.1 in their latest releases, so their last compatible versions must be installed by manifest URL:*
 * DDB-Importer 5.2.38: https://github.com/MrPrimate/ddb-importer/releases/download/5.2.38/module.json
 * Rest Recovery 1.17.2: https://github.com/roth-michael/FoundryVTT-RestRecovery/releases/download/1.17.2/module.json
 * Tidy 5e Sheets 5.7.5: https://github.com/kgar/foundry-vtt-tidy-5e-sheets/releases/download/v5.7.5/module.json
-* Build-A-Bonus 12.1.4: https://github.com/krbz999/babonus/releases/download/v12.1.4/module.json
 
 ### The "CPR - Descriptions" journal is blank:
 This is intentional. Features do not come with descriptions in CPR due to copyright. You can manually fill these out and they will be added to items that are created in a macro. This includes features on summon creatures, added features during a spell such as dragon's breath, among others.
