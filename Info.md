@@ -130,12 +130,14 @@ This tab has a multi-select input labeled "Generic Monster Features" that displa
 When a generic feature is applied that has configuration options, a fieldset will appear below the drop-down with inputs for the available options. Not all generic monster features will have configuration options. Many generic monster features will also use data from, or simply run, the item that they are on.
 
 Currently Available Generic Monster Features, an example, and their configuration options:
-- **Ability Drain** - Shadow Strength Drain - *Formula, Expiration, Ability*
+- **Ability Drain** - Shadow Strength Drain - *Formula, Expiration, Ability, Check Save*
 - **Advantage Damage Bonus** - Shadow Demon Claws - *Formula*
-- **Aura Damage End of Turn** - Bodak Aura of Annihilation - *Distance, Immune Creature Types, Affects Allies*
 - **Auto Grapple** - Mind Flayer Tentacles - *Grapple Escape DC, Grants Disadvantage on Escape Checks*
+- **Auto Push** - Poltergeist Telekinetic Thrust - *Distance, Failed Save, Hit Target, Max Size*
 - **Berserk** - Clay Golem Berserk - *HP Threshold, Formula, Dice Roll Threshold*
+- **Contextual Bonus** - Deep Gnome (Svirfneblin) Stone Camouflage - *Ability Saves, Ability Checks, Skill Checks, Condition, Gives Advantage, Optional Bonus*
 - **Damage on Turn Start** - Clockwork Defender Electrified Bite - *Optional Formula*
+- **Damaging Aura** - Bodak Aura of Annihilation - *Distance, Immune Creature Types, Affects Allies, Turn Trigger*
 - **Death Burst** - Magma Mephit - *Range*
 - **Engulf** TBD
 - **Enlarge** - Duergar Enlarge - *Double Damage Dice Instead of +1d4, Play Animation*
