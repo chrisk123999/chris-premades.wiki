@@ -138,24 +138,27 @@ Currently Available Generic Monster Features, an example, and their configuratio
 - **Contextual Bonus** - Deep Gnome (Svirfneblin) Stone Camouflage - *Ability Saves, Ability Checks, Skill Checks, Condition, Gives Advantage, Optional Bonus*
 - **Damage on Turn Start** - Clockwork Defender Electrified Bite - *Optional Formula*
 - **Damaging Aura** - Bodak Aura of Annihilation - *Distance, Immune Creature Types, Affects Allies, Turn Trigger*
-- **Death Burst** - Magma Mephit - *Range*
+- **Death Burst** - Magma Mephit
+- **Effect Immunity** - Ghost Horrific Visage - *Duration (Seconds)*
 - **Engulf** TBD
 - **Enlarge** - Duergar Enlarge - *Double Damage Dice Instead of +1d4, Play Animation*
 - **Gaze** - Medusa Petrifying Gaze - *Distance, Can Avert Eyes, Averting Eyes Grants Creature Advantage*
-- **Immunity on Save** TBD
-- **Regeneration** - Troll Regeneration - *Bypass Damage Types, Damage Required to Kill when at 0hp, Dies At 0hp, Crits Bypass Regeneration, Show Icon*
 - **Keen Senses** - Vulture Keen Sight and Smell - *Hearing, Sight, Smell*
+- **Life Steal** - Vampire Bite - *Check Saves, Critical Only, Display Formula Roll, Excess Healing as Temp HP, Reduce Max HP, Formula, Healing Type, Max HP Reduction Recovery, Percentage, Damage Types, Ignored Creature Types, Valid Items
 - **Martial Advantage** - Hobgoblin Martial Advantage - *Formula, Automatically Use, Animation**
 - **Pack Tactics** - Kobold Pack Tactics
 - **Parry** - Knight Parry - *Formula, Show Roll*
 - **Reduce** - Duergar Mind Master Reduce - *Play Animation, 1 Damage Str Attacks, Dis on Str Attacks, Always Reduce to Tiny, +5 to AC and Stealth*
-- **Reduce Maximum HP** - Succubus Draining Kiss - *Damage Type that Reduces Health, Reduce by Roll, Expires on Short Rest, Expires on Long Rest, Reduce by Half of Damage
+- **Reduce Maximum HP** - Succubus Draining Kiss - *Damage Type that Reduces Health, Reduce by Roll, Expires on Short Rest, Expires on Long Rest, Reduce by Half of Damage, Check Saves*
+- **Regeneration** - Troll Regeneration - *Bypass Damage Types, Damage Required to Kill when at 0hp, Dies At 0hp, Crits Bypass Regeneration, Show Icon*
 - **Spell Turning** - Crag Cat Spell Turning - *Advantage on Saves, Target Caster on Success, Maximum Spell Level*
 - **Start of Turn Save** TBD
 - **Sunlight Sensitivity** - Kobold Sunlight Sensitivity - *Bright Light means Sunlight*
 - **Surprise Attack** - Bugbear Surprise Attack - *Formula, Use Dialog*
 - **Swarm Damage** - Swarm of Poisonous Snakes
-- **Touch Damage** - Fire Elemental Fire Form
+- **Teleport** - Blink Dog Teleport - *Range, Animation*
+- **Touch Damage** - Fire Elemental Fire Form - *Range*
+- **Undead Fortitude** - Zombie Undead Fortitude - *Bypass Damage Types, Crits Bypass*
 
 # Manual Rolls
 CPR has several Manual Rolling settings that enable and specific what and when should get prompted for an input for a dice total. Enabling CPR's manual rolls replaces core's roll resolver, that is how foundry operates with custom roll resolvers. However, rolls that are not set to have a manual roll will get fulfilled through virtual dice instead.<br>
