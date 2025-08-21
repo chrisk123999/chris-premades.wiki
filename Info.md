@@ -144,7 +144,7 @@ Currently Available Generic Monster Features, an example, and their configuratio
 - **Enlarge** - Duergar Enlarge - *Double Damage Dice Instead of +1d4, Play Animation*
 - **Gaze** - Medusa Petrifying Gaze - *Distance, Can Avert Eyes, Averting Eyes Grants Creature Advantage*
 - **Keen Senses** - Vulture Keen Sight and Smell - *Hearing, Sight, Smell*
-- **Life Steal** - Vampire Bite - *Check Saves, Critical Only, Display Formula Roll, Excess Healing as Temp HP, Reduce Max HP, Formula, Healing Type, Max HP Reduction Recovery, Percentage, Damage Types, Ignored Creature Types, Valid Items
+- **Life Steal** - Vampire Bite - *Check Saves, Critical Only, Display Formula Roll, Excess Healing as Temp HP, Reduce Max HP, Formula, Healing Type, Max HP Reduction Recovery, Percentage, Damage Types, Ignored Creature Types, Valid Items*
 - **Martial Advantage** - Hobgoblin Martial Advantage - *Formula, Automatically Use, Animation**
 - **Pack Tactics** - Kobold Pack Tactics
 - **Parry** - Knight Parry - *Formula, Show Roll*
