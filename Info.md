@@ -151,6 +151,7 @@ Currently Available Generic Monster Features, an example, and their configuratio
 - **Reduce** - Duergar Mind Master Reduce - *Play Animation, 1 Damage Str Attacks, Dis on Str Attacks, Always Reduce to Tiny, +5 to AC and Stealth*
 - **Reduce Maximum HP** - Succubus Draining Kiss - *Damage Type that Reduces Health, Reduce by Roll, Expires on Short Rest, Expires on Long Rest, Reduce by Half of Damage, Check Saves*
 - **Regeneration** - Troll Regeneration - *Bypass Damage Types, Damage Required to Kill when at 0hp, Dies At 0hp, Crits Bypass Regeneration, Show Icon*
+- **Reroll Save On Damage** - Aboleth Dominate Mind - *Exclude Source, Optional Save DC*
 - **Spell Turning** - Crag Cat Spell Turning - *Advantage on Saves, Target Caster on Success, Maximum Spell Level*
 - **Start of Turn Save** TBD
 - **Sunlight Sensitivity** - Kobold Sunlight Sensitivity - *Bright Light means Sunlight*
