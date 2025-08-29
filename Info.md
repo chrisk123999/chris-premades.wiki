@@ -131,6 +131,7 @@ When a generic feature is applied that has configuration options, a fieldset wil
 
 Currently Available Generic Monster Features, an example, and their configuration options:
 - **Ability Drain** - Shadow Strength Drain - *Formula, Expiration, Ability, Check Save*
+- **Activity on Rest** - Otyugh Bite - *Activities to Trigger, Check Hit, Check Save, Trigger on Long Rest Only, Effect Expires on Activity Save, Trigger Only Once*
 - **Advantage Damage Bonus** - Shadow Demon Claws - *Formula*
 - **Auto Grapple** - Mind Flayer Tentacles - *Grapple Escape DC, Grants Disadvantage on Escape Checks*
 - **Auto Push** - Poltergeist Telekinetic Thrust - *Distance, Failed Save, Hit Target, Max Size*
@@ -149,11 +150,12 @@ Currently Available Generic Monster Features, an example, and their configuratio
 - **Pack Tactics** - Kobold Pack Tactics
 - **Parry** - Knight Parry - *Formula, Show Roll*
 - **Reduce** - Duergar Mind Master Reduce - *Play Animation, 1 Damage Str Attacks, Dis on Str Attacks, Always Reduce to Tiny, +5 to AC and Stealth*
-- **Reduce Maximum HP** - Succubus Draining Kiss - *Damage Type that Reduces Health, Reduce by Roll, Expires on Short Rest, Expires on Long Rest, Reduce by Half of Damage, Check Saves*
+- **Reduce Maximum HP** - Succubus Draining Kiss - *Damage Type that Reduces Health, Reduce by Roll, Expires on Short Rest, Expires on Long Rest, Reduce by Half of Damage, Check Saves, Remove on Save*
 - **Regeneration** - Troll Regeneration - *Bypass Damage Types, Damage Required to Kill when at 0hp, Dies At 0hp, Crits Bypass Regeneration, Show Icon*
 - **Reroll Save On Damage** - Aboleth Dominate Mind - *Exclude Source, Optional Save DC*
 - **Spell Turning** - Crag Cat Spell Turning - *Advantage on Saves, Target Caster on Success, Maximum Spell Level*
 - **Start of Turn Save** TBD
+- **Suffocate** - Darkmantle Crush - *Starts Out of Air*
 - **Sunlight Sensitivity** - Kobold Sunlight Sensitivity - *Bright Light means Sunlight*
 - **Surprise Attack** - Bugbear Surprise Attack - *Formula, Use Dialog*
 - **Swarm Damage** - Swarm of Poisonous Snakes
