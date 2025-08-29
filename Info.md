@@ -153,7 +153,7 @@ Currently Available Generic Monster Features, an example, and their configuratio
 - **Reduce Maximum HP** - Succubus Draining Kiss - *Damage Type that Reduces Health, Reduce by Roll, Expires on Short Rest, Expires on Long Rest, Reduce by Half of Damage, Check Saves, Remove on Save*
 - **Regeneration** - Troll Regeneration - *Bypass Damage Types, Damage Required to Kill when at 0hp, Dies At 0hp, Crits Bypass Regeneration, Show Icon*
 - **Reroll Save On Damage** - Aboleth Dominate Mind - *Exclude Source, Optional Save DC*
-- **Roll for Activity** - Slaad Chaos Claw
+- **Roll for Activity** - Slaad Chaos Claw - *Reroll if activity has no uses left*
 - **Spell Turning** - Crag Cat Spell Turning - *Advantage on Saves, Target Caster on Success, Maximum Spell Level*
 - **Start of Turn Save** TBD
 - **Suffocate** - Darkmantle Crush - *Starts Out of Air*
