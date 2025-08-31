@@ -136,6 +136,8 @@ Currently Available Generic Monster Features, an example, and their configuratio
 - **Auto Grapple** - Mind Flayer Tentacles - *Grapple Escape DC, Grants Disadvantage on Escape Checks*
 - **Auto Push** - Poltergeist Telekinetic Thrust - *Distance, Failed Save, Hit Target, Max Size*
 - **Berserk** - Clay Golem Berserk - *HP Threshold, Formula, Dice Roll Threshold*
+- **Blood Frenzy** - Piranha Bite
+- **Bloodied Frenzy** - Bloodied Frenzy
 - **Contextual Bonus** - Deep Gnome (Svirfneblin) Stone Camouflage - *Ability Saves, Ability Checks, Skill Checks, Condition, Gives Advantage, Optional Bonus*
 - **Damage on Turn Start** - Clockwork Defender Electrified Bite - *Optional Formula*
 - **Damaging Aura** - Bodak Aura of Annihilation - *Distance, Immune Creature Types, Affects Allies, Turn Trigger*
