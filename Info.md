@@ -147,6 +147,7 @@ Currently Available Generic Monster Features, an example, and their configuratio
 - **Keen Senses** - Vulture Keen Sight and Smell - *Hearing, Sight, Smell*
 - **Life Steal** - Vampire Bite - *Check Saves, Critical Only, Display Formula Roll, Excess Healing as Temp HP, Reduce Max HP, Formula, Healing Type, Max HP Reduction Recovery, Percentage, Damage Types, Ignored Creature Types, Valid Items*
 - **Martial Advantage** - Hobgoblin Martial Advantage - *Formula, Automatically Use, Animation**
+- **Movement Bonus Activity** - Goat Ram - *Activities to Trigger, Check Save, Distance, Damage Bonus, Replace Damage Formula, Max Size*
 - **Pack Tactics** - Kobold Pack Tactics
 - **Parry** - Knight Parry - *Formula, Show Roll*
 - **Reduce** - Duergar Mind Master Reduce - *Play Animation, 1 Damage Str Attacks, Dis on Str Attacks, Always Reduce to Tiny, +5 to AC and Stealth*
