@@ -131,6 +131,7 @@ When a generic feature is applied that has configuration options, a fieldset wil
 
 Currently Available Generic Monster Features, an example, and their configuration options:
 - **Ability Drain** - Shadow Strength Drain - *Formula, Expiration, Ability, Check Save*
+- **Activity on Effect Expiry** - Medusa Petrifying Gaze - *Activities to Trigger, No Trigger if Effect Ends Early*
 - **Activity on Rest** - Otyugh Bite - *Activities to Trigger, Check Hit, Check Save, Trigger on Long Rest Only, Effect Expires on Activity Save, Trigger Only Once*
 - **Advantage Damage Bonus** - Shadow Demon Claws - *Formula*
 - **Auto Grapple** - Mind Flayer Tentacles - *Grapple Escape DC, Grants Disadvantage on Escape Checks*
