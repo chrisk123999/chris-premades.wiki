@@ -146,6 +146,7 @@ Currently Available Generic Monster Features, an example, and their configuratio
 - **Effect Immunity** - Ghost Horrific Visage - *Duration (Seconds)*
 - **Engulf** TBD
 - **Enlarge** - Duergar Enlarge - *Double Damage Dice Instead of +1d4, Play Animation*
+- **Failed By Amount** - Homunculus Bite - *Activities to Trigger, Amount**
 - **Gaze** - Medusa Petrifying Gaze - *Distance, Can Avert Eyes, Averting Eyes Grants Creature Advantage*
 - **Keen Senses** - Vulture Keen Sight and Smell - *Hearing, Sight, Smell*
 - **Life Steal** - Vampire Bite - *Check Saves, Critical Only, Display Formula Roll, Excess Healing as Temp HP, Reduce Max HP, Formula, Healing Type, Max HP Reduction Recovery, Percentage, Damage Types, Ignored Creature Types, Valid Items*
