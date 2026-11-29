@@ -15,7 +15,7 @@ once the owner's reaction is spent.
 | --- | --- | --- | --- |
 | **Activity**<br>`activityId` | Activity |  | Activity rolled when the attack is redirected. Leave blank to use the item. |
 | **Range**<br>`range` | Number | `5` | Maximum distance between the creature being attacked and the new target. |
-| **Disposition**<br>`disposition` | Choice |  | Only creatures with this disposition toward the creature being attacked can become the new target. |
+| **Disposition**<br>`disposition` | Choice |  | Only creatures with this disposition toward the creature being attacked can become the new target. Choices: All. |
 | **Size Limit**<br>`sizes` | Choices |  | Limit the new target to these sizes. |
 | **Swap Places**<br>`swapPlaces` | On/Off | Off | The creature being attacked and the new target swap places. |
 | **Require Cover**<br>`requireCover` | On/Off | Off | Only offer the redirect while the creature being attacked has cover from the attacker. |

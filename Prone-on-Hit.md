@@ -12,7 +12,7 @@ Knocks prone each target the activity hits.
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
-| **Max Size**<br>`maxSize` | Choice |  | Targets larger than this size are not knocked prone. |
+| **Max Size**<br>`maxSize` | Choice |  | Targets larger than this size are not knocked prone. Choices: None. |
 
 ## Used by
 

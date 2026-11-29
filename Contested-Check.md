@@ -15,7 +15,7 @@ with the activity's own check. Declining the roll cancels the use.
 | --- | --- | --- | --- |
 | **Skills**<br>`sourceSkills` | Choices |  | Skills the user contests with. The highest total is rolled. The activity's own check is the target's side. |
 | **Abilities**<br>`sourceAbilities` | Choices |  | Ability checks the user contests with when no skill is set. The highest modifier is rolled. |
-| **Max Size**<br>`advantageMaxSize` | Choice |  | Roll the contest with advantage when every target is this size or smaller. |
+| **Max Size**<br>`advantageMaxSize` | Choice |  | Roll the contest with advantage when every target is this size or smaller. Choices: None. |
 | **Size Check**<br>`sizeCheck` | Choice |  | Remove targets that are too large or immune for this grapple or shove. Choices: None, Grapple, Shove (Push), Shove (Prone). |
 | **Grappled Targets Only**<br>`grappledOnly` | On/Off | Off | Remove targets the user is not grappling. Cancels the use when no target is left. |
 

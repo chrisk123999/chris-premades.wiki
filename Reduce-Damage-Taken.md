@@ -25,8 +25,8 @@ is subtracted from the damage. A reaction activity is skipped once the owner's r
 
 ## Used by
 
-<details><summary>4 CPR items</summary>
+<details><summary>5 CPR items</summary>
 
-[Interdict Boons: Abating Seal (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Interdict_Boons__Abating_Seal_pxZq2puFz6G400tP.json), [Maneuvers: Parry (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Maneuvers__Parry_ylZRlBy4Hbtfd7LB.json), [Righteous Heritor: Soothe Pain (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Righteous_Heritor__Soothe_Pain_q2vsMmA2WFBkCayT.json), [Spellfire Spark (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Spellfire_Spark_cU1ZMfiTcsbYeQPy.json)
+[Deflect Missiles (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Deflect_Missiles_yGDCCQ3C8WLWpxUO.json), [Interdict Boons: Abating Seal (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Interdict_Boons__Abating_Seal_pxZq2puFz6G400tP.json), [Maneuvers: Parry (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Maneuvers__Parry_ylZRlBy4Hbtfd7LB.json), [Righteous Heritor: Soothe Pain (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Righteous_Heritor__Soothe_Pain_q2vsMmA2WFBkCayT.json), [Spellfire Spark (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Spellfire_Spark_cU1ZMfiTcsbYeQPy.json)
 
 </details>

@@ -4,7 +4,9 @@
 
 Applies firearm rules and the explosive, recoil and blaring weapon properties to the weapon. A natural attack roll at
 or below the misfire score misses and damages the firearm, and a damaged or broken firearm can't attack. The item's
-`repair` activity rolls a tinker's tools check against 8 + the misfire score, and a failure breaks the firearm.
+`repair` activity rolls a tinker's tools check against 8 + the misfire score, and a failure breaks the firearm. The
+workflow property `firearmMisfireBonus` raises the misfire score for one attack, and `firearmNoMisfire` stops that
+attack from misfiring.
 
 | Identifier | Bound on | Runs on |
 | --- | --- | --- |

@@ -19,8 +19,8 @@ range, the new area is deleted and nothing moves.
 
 ## Used by
 
-<details><summary>4 CPR items</summary>
+<details><summary>5 CPR items</summary>
 
-[Conjure Celestial (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Conjure_Celestial_AeJR4YgBbZ5b9joY.json), [Dawn (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2014/Dawn_mX1tjq19mW3QC4Vc.json), [Gust of Wind (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Gust_of_Wind_jDhXYksO5uBtWSWw.json), [Moonbeam (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Moonbeam_z92oDaB1tWGoASy3.json)
+[Conjure Celestial (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Conjure_Celestial_AeJR4YgBbZ5b9joY.json), [Dawn (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2014/Dawn_mX1tjq19mW3QC4Vc.json), [Gust of Wind (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Gust_of_Wind_jDhXYksO5uBtWSWw.json), [Moonbeam (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Moonbeam_z92oDaB1tWGoASy3.json), [Nature's Sanctuary (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Nature_s_Sanctuary_NMGdAD3AKIrpVIEK.json)
 
 </details>

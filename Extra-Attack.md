@@ -34,8 +34,8 @@ A result of 0 from the `actorExtraAttack` called event cancels all of them.
 
 ## Used by
 
-<details><summary>2 CPR items</summary>
+<details><summary>4 CPR items</summary>
 
-[Ki (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Ki_02NOkS9NWeMjIdrz.json), [Monk's Focus (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Monk_s_Focus_dV2JQJKDn469bcF7.json)
+[Fisticuffs (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Fisticuffs_5hJ97ihgg68TUVrp.json), [Ki (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Ki_02NOkS9NWeMjIdrz.json), [Monk's Focus (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Monk_s_Focus_dV2JQJKDn469bcF7.json), [Moxie (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Moxie_Wbgm3vM6bhzctehv.json)
 
 </details>

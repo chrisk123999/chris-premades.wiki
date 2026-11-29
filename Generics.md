@@ -6,6 +6,7 @@ Generic macros are configurable automations that any item, activity or effect ca
 
 | Generic | Description | Bound on |
 | --- | --- | --- |
+| [Sound Effects](../wiki/Sound-Effects)<br>`soundEffects` | Plays chosen sounds when the item is used, when its attack is rolled, when the attack hits, misses or crits, and when its damage is rolled. | item |
 | [Spell Animation](../wiki/Spell-Animation)<br>`spellAnimation` | Plays an animation at each target and an animation over the placed area once the item's roll finishes. | item |
 | [Weapon Animation](../wiki/Weapon-Animation)<br>`weaponAnimation` | Plays an attack animation from the attacker to each target after the attack roll, or after the saves for a weapon's save activity such as a cone or burst of fire. | item |
 
@@ -32,12 +33,13 @@ Generic macros are configurable automations that any item, activity or effect ca
 | [Attack Rider](../wiki/Attack-Rider)<br>`attackRider` | Offers this activity as an optional damage bonus when an attack hits, then rolls the activity on the hit targets. | activity |
 | [Blade Spell](../wiki/Blade-Spell)<br>`bladeSpell` | Makes an attack with one of the caster's equipped weapons against a single target, then applies effects and activities to the hit target and to chosen creatures near it. | item |
 | [Damage Bonus to One Roll](../wiki/Damage-Bonus-to-One-Roll)<br>`damageBonusToOneRoll` | Adds a bonus formula to the actor's matching damage or healing rolls, either offered as an optional bonus or applied automatically. | effect, item |
-| [Modify Next Damage](../wiki/Modify-Next-Damage)<br>`modifyNextDamage` | Maximizes or doubles the next damage roll made by the actor that has this effect. | effect |
+| [Modify Next Damage](../wiki/Modify-Next-Damage)<br>`modifyNextDamage` | Maximizes or doubles the next damage roll made by the actor that has this effect, or the next damage roll that hits it. | effect |
 | [Negate Damage from Effect](../wiki/Negate-Damage-from-Effect)<br>`negateDamageFromEffect` | Negates the item's damage to each target that has an effect with one of the chosen identifiers. | item |
 | [Next Hit Rider](../wiki/Next-Hit-Rider)<br>`nextHitRider` | Adds bonus damage to the actor's next hit, then rolls a rider activity from the origin spell on the target and removes the effect. | effect |
 | [Reduce Damage Taken](../wiki/Reduce-Damage-Taken)<br>`reduceDamageTaken` | Rolls an activity to reduce damage taken by the owner, or by creatures near it, when a hit deals damage. | item |
 | [Reflect on Hit](../wiki/Reflect-on-Hit)<br>`reflectOnHit` | Rolls an activity against each creature that hits the effect's bearer with an attack, before the attack's damage is applied. | effect |
 | [Select Damage Type](../wiki/Select-Damage-Type)<br>`selectDamageType` | Prompts for a damage type and applies it to every damage roll of the item. | item |
+| [Self Damage](../wiki/Self-Damage)<br>`selfDamage` | The user loses hit points when the activity is used, once its targets are chosen. | activity |
 
 ## Mechanics
 
@@ -51,6 +53,7 @@ Generic macros are configurable automations that any item, activity or effect ca
 | [Feat Ability](../wiki/Feat-Ability)<br>`featAbility` | Uses the ability chosen in a feat's Ability Score Improvement for the item's save DCs, attack rolls and cast spells. | item |
 | [Firearm](../wiki/Firearm)<br>`firearm` | Applies firearm rules and the explosive, recoil and blaring weapon properties to the weapon. | item |
 | [Grapple Attack Advantage](../wiki/Grapple-Attack-Advantage)<br>`grappleAttackAdvantage` | Grants advantage on attack rolls when every target is grappled by the attacker. | effect, item |
+| [Grapple Size Bonus](../wiki/Grapple-Size-Bonus)<br>`grappleSizeBonus` | Counts the actor as larger when checking which creatures it can grapple or shove. | effect, item |
 | [Hide](../wiki/Hide)<br>`hide` | Gives the user the Hiding status once the check finishes, unless the check failed. | activity |
 | [Ignore Cover](../wiki/Ignore-Cover)<br>`ignoreCover` | Lets the actor's single-target attacks ignore cover up to the chosen level by adding an attack bonus equal to the target's cover bonus. | effect, item |
 | [Immune Auto Succeed](../wiki/Immune-Auto-Succeed)<br>`immuneAutoSucceed` | Targets immune to a condition this activity applies automatically succeed on its check or save. | activity |
@@ -59,7 +62,7 @@ Generic macros are configurable automations that any item, activity or effect ca
 | [Move Targets](../wiki/Move-Targets)<br>`moveTargets` | Lets each target of the activity move once the roll finishes, without provoking opportunity attacks. | activity |
 | [Pack Tactics](../wiki/Pack-Tactics)<br>`packTactics` | Grants advantage on attack rolls against a target that is near one of the attacker's allies. | effect, activity, item |
 | [Prevent Death](../wiki/Prevent-Death)<br>`preventDeath` | Offers to use this item when a hit would drop a creature from above 0 hit points to 0, and keeps it above 0 instead. | item |
-| [Proficiency Choice](../wiki/Proficiency-Choice)<br>`proficiencyChoice` | Prompts for a skill or tool for each target once the roll finishes, then applies an effect built around the choice. | activity |
+| [Proficiency Choice](../wiki/Proficiency-Choice)<br>`proficiencyChoice` | Prompts for a skill, tool or saving throw for each target once the roll finishes, then applies an effect built around the choice. | activity |
 | [Reduce Max HP](../wiki/Reduce-Max-HP)<br>`reduceMaxHP` | Reduces the hit point maximum of the activity's targets by the damage dealt or by a rolled formula, once at least one target is hit. | activity |
 | [Require Tools](../wiki/Require-Tools)<br>`requireTools` | Cancels the activity, and spells cast through it, unless the user has one of the listed tools. | activity |
 | [Rolled Duration](../wiki/Rolled-Duration)<br>`rolledDuration` | Rolls the effect's duration when the effect is created and posts the roll to chat. | effect |
@@ -74,7 +77,7 @@ Generic macros are configurable automations that any item, activity or effect ca
 | [Move Region](../wiki/Move-Region)<br>`moveRegion` | Moves the region an earlier activity placed to the area this activity places, then deletes the new area. | activity |
 | [Movement Animation](../wiki/Movement-Animation)<br>`movementAnimation` | After the activity is used, prompts for locations within range and moves the user's token through them. | activity |
 | [Forced Movement](../wiki/Forced-Movement)<br>Pull on Fail: `pullOnFail`<br>Pull on Hit: `pullOnHit`<br>Push on Fail: `pushOnFail`<br>Push on Hit: `pushOnHit` | Pushes targets away from the user or pulls them toward it once the roll finishes. | activity |
-| [Teleport](../wiki/Teleport)<br>`teleport` | Teleports the user or the targets that failed their save once the activity's roll finishes, or swaps the user with a target. | activity |
+| [Teleport](../wiki/Teleport)<br>`teleport` | Teleports the user, every target or the targets that failed their save once the activity's roll finishes, or swaps the user with a target. | activity |
 
 ## Rolls
 
@@ -90,14 +93,14 @@ Generic macros are configurable automations that any item, activity or effect ca
 
 | Generic | Description | Bound on |
 | --- | --- | --- |
-| [Summon Modifier](../wiki/Summon-Modifier)<br>`summonModifier` | Adds an effect, items or the magical property on damaging items to summons as they are created. | item |
+| [Summon Modifier](../wiki/Summon-Modifier)<br>`summonModifier` | Adds an effect, items, hit points per hit die or the magical property on damaging items to summons as they are created. | item |
 | [Touch Delivery](../wiki/Touch-Delivery)<br>`touchDelivery` | Delivers the actor's next touch spell through one of their summons, spending that summon's reaction. | activity |
 
 ## Targeting
 
 | Generic | Description | Bound on |
 | --- | --- | --- |
-| [Additional Targets](../wiki/Additional-Targets)<br>`additionalTargets` | When its owner uses another matching item with at least one target, prompts to add nearby tokens as extra targets. | item |
+| [Additional Targets](../wiki/Additional-Targets)<br>`additionalTargets` | Prompts to add nearby tokens as extra targets when an item matching certain criteria is used. | item |
 | [Aura Designation](../wiki/Aura-Designation)<br>`auraDesignation` | When the spell's first activity is used, prompts the caster for creatures its aura leaves unaffected. | item |
 | [Extra Attack](../wiki/Extra-Attack)<br>`extraAttack` | After the activity is used, splits a number of attacks with another item on the actor among enemies within that item's range. | activity |
 | [Multi Single Target](../wiki/Multi-Single-Target)<br>`multiSingleTarget` | Splits a rolled number of single-target attacks among the activity's targets and rolls the attack activity once per attack. | item |
@@ -112,8 +115,8 @@ Generic macros are configurable automations that any item, activity or effect ca
 | [Restore Uses](../wiki/Restore-Uses)<br>`restoreUses` | Controls when this item's restore activity can be used, and offers to run it when another activity needs a use and none remain. | item |
 | [Special Item Use](../wiki/Special-Item-Use)<br>`specialItemUse` | Uses an activity from another of the user's items on the same targets once the roll finishes. | activity |
 | [Stored Item](../wiki/Stored-Item)<br>`storedItem` | When the item is used, creates the item or creatures it stores, such as the contents of a patch or card. | item |
-| [Use on Death](../wiki/Use-on-Death)<br>`useOnDeath` | Uses this item when its owner gains the Dead status. | item |
-| [Use on Event](../wiki/Use-on-Event)<br>`useOnEvent` | Uses the activity after a rest or at the start or end of its owner's turn. | activity |
+| [Use on Death](../wiki/Use-on-Death)<br>`useOnDeath` | Uses this item when its owner gains one of the chosen statuses. | item |
+| [Use on Event](../wiki/Use-on-Event)<br>`useOnEvent` | Uses the activity after a rest, at the start or end of its owner's turn, on initiative, after its owner uses another item, when a nearby creature ends its turn, or after its owner takes damage. | activity |
 
 ## Utility
 
@@ -122,3 +125,5 @@ Generic macros are configurable automations that any item, activity or effect ca
 | [Action Dismissal](../wiki/Action-Dismissal)<br>`actionDismissal` | Deletes the item once it is used. | item |
 | [Remove Region](../wiki/Remove-Region)<br>`removeRegion` | Deletes the effect at the next turn change in combat. | effect |
 | [Skill Ability](../wiki/Skill-Ability)<br>`skillAbility` | Checks with the selected skills use whichever selected ability gives the highest modifier, counting ability check bonuses. | item |
+| [Spell Slot Recovery](../wiki/Spell-Slot-Recovery)<br>`spellSlotRecovery` | Lets the user pick expended spell slots to recover once the activity's roll finishes, up to a total number of slot levels and no higher than a maximum slot level. | activity |
+| [Unique Effect](../wiki/Unique-Effect)<br>`uniqueEffect` | Removes other effects with this effect's identifier when it is created. | effect |
