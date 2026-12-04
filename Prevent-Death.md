@@ -3,9 +3,9 @@
 # Prevent Death
 
 Offers to use this item when a hit would drop a creature from above 0 hit points to 0, and keeps it above 0
-instead. The item needs a use remaining, and each trigger asks the owner to confirm. Once it keeps a creature up, it
-runs the `preventDeath` called event with the item and the workflow. The use activity rolls once the triggering roll
-finishes, after its damage is applied.
+instead. The item needs a use remaining. With confirm on, each trigger asks the owner first. Once it keeps a creature
+up, it runs the `preventDeath` called event with the item and the workflow. The use activity rolls once the
+triggering roll finishes, after its damage is applied.
 
 | Identifier | Bound on | Runs on |
 | --- | --- | --- |
@@ -15,6 +15,7 @@ finishes, after its damage is applied.
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
+| **Confirm**<br>`confirm` | On/Off | On | Ask the owner before keeping the creature up. Off applies it on its own. |
 | **Include Killed Outright**<br>`killedOutright` | On/Off | Off | Also trigger when the damage would kill the creature outright. |
 | **Killed Outright Only**<br>`deathOnly` | On/Off | Off | Only trigger when the damage would kill the creature outright. |
 | **Survival Save Activity**<br>`saveActivity` | Activity |  | Roll this activity when the feature is used; a failed save stops it from preventing death. |
@@ -33,8 +34,8 @@ finishes, after its damage is applied.
 
 ## Used by
 
-<details><summary>7 CPR items</summary>
+<details><summary>9 CPR items</summary>
 
-[Fighting Spirit (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Fighting_Spirit_taV6iVef8CZ7z3H5.json), [I Survived to Tell the Tale (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/I_Survived_to_Tell_the_Tale_yvq4wzw6U8PRrhus.json), [Relentless Endurance (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Relentless_Endurance_NyIoFgUzxqO7lUnX.json), [Rite Revival (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Rite_Revival_tpIfZf2NJiYm1xZX.json), [Strength Before Death (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Strength_Before_Death_lGMt7ZTesValr7X8.json), [Strength of the Grave (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Strength_of_the_Grave_040PvjCVonVk7uwr.json), [You Die on My Command! (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/You_Die_on_My_Command__THJqJL69kBKPJQcd.json)
+[Fighting Spirit (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Fighting_Spirit_taV6iVef8CZ7z3H5.json), [I Survived to Tell the Tale (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/I_Survived_to_Tell_the_Tale_yvq4wzw6U8PRrhus.json), [Relentless Endurance (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Relentless_Endurance_NyIoFgUzxqO7lUnX.json), [Rite Revival (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Rite_Revival_tpIfZf2NJiYm1xZX.json), [Stage 2 Boon: Undead Resilience (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Stage_2_Boon__Undead_Resilience_Aed76iFGFq7UC7kx.json), [Strength Before Death (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Strength_Before_Death_lGMt7ZTesValr7X8.json), [Strength of the Grave (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Strength_of_the_Grave_040PvjCVonVk7uwr.json), [Undead Fortitude (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Undead_Fortitude_05eLG32DTWM34hxz.json), [You Die on My Command! (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/You_Die_on_My_Command__THJqJL69kBKPJQcd.json)
 
 </details>

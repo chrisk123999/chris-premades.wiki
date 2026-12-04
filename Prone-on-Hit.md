@@ -16,8 +16,8 @@ Knocks prone each target the activity hits.
 
 ## Used by
 
-<details><summary>1 CPR item</summary>
+<details><summary>3 CPR items</summary>
 
-[Special Moves: Uppercut (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Special_Moves__Uppercut_flqPLLoRm7rDLHvH.json)
+[Bite (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Bite_K9xjDxauFXh6bqTC.json), [Extinguish (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-misc-2024/Extinguish_Poqflqle1lcYTLq2.json), [Special Moves: Uppercut (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Special_Moves__Uppercut_flqPLLoRm7rDLHvH.json)
 
 </details>

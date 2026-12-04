@@ -4,7 +4,8 @@
 
 Reduces the hit point maximum of the activity's targets by the damage dealt or by a rolled formula, once at least one
 target is hit. Repeat uses add to the existing reduction from the same activity. A target whose reduction reaches
-its hit point maximum is marked dead.
+its hit point maximum is marked dead. With a Parent Effect chosen, the reduction ends when the target loses the effect
+this item applied from it.
 
 | Identifier | Bound on | Runs on |
 | --- | --- | --- |
@@ -20,12 +21,13 @@ its hit point maximum is marked dead.
 | **Remove On Save**<br>`removeOnSave` | On/Off | Off | With Check Saves on, a successful save removes the existing reduction from this activity. |
 | **Short Rest Cures**<br>`shortRestCures` | On/Off | Off | The reduction ends on a short rest. |
 | **Long Rest Cures**<br>`longRestCures` | On/Off | On | The reduction ends on a long rest. Ignored when Short Rest Cures is on. |
+| **Parent Effect**<br>`parentEffect` | Select Effect |  | The reduction ends when the target loses the effect this item applied from the chosen effect. |
 | **Damage Types**<br>`damageTypes` | Choices |  | Only damage of these types counts. Ignored when Reduce By Roll is set. |
 
 ## Used by
 
-<details><summary>1 CPR item</summary>
+<details><summary>4 CPR items</summary>
 
-[Crimson Lash Blade (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-automation-items/Crimson_Lash_Blade_ltKwNXraCOmygfgF.json)
+[Bite (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Bite_9o9koG9c4CKVGaZM.json), [Bite (Bat or Vampire Form Only) (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Bite__Bat_or_Vampire_Form_Only__EVTLjiky5UWTSF4t.json), [Crimson Lash Blade (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-automation-items/Crimson_Lash_Blade_ltKwNXraCOmygfgF.json), [Rotting Fist (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Rotting_Fist_8AyF7wf6ZLNXItgb.json)
 
 </details>

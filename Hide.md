@@ -26,8 +26,8 @@ already has.
 
 ## Used by
 
-<details><summary>2 CPR items</summary>
+<details><summary>4 CPR items</summary>
 
-[Cunning Action (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Cunning_Action_um4BlVaGmkY2B5UQ.json), [Hide (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-misc-2024/Hide_yaMhNkGhdc8oQvD6.json)
+[Cunning Action (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Cunning_Action_um4BlVaGmkY2B5UQ.json), [Hide (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-misc-2024/Hide_yaMhNkGhdc8oQvD6.json), [Reduce (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Reduce_vopfxAQAGUa0j9JK.json), [Stage 1 Boon: Strigoi Bloodline (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Stage_1_Boon__Strigoi_Bloodline_OfTzkxBqfbYZgjUt.json)
 
 </details>

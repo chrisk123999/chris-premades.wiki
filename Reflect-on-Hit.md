@@ -30,8 +30,8 @@ with several same-named effects reflects once, from the one with the highest cas
 
 ## Used by
 
-<details><summary>5 CPR items</summary>
+<details><summary>7 CPR items</summary>
 
-[Armor of Agathys (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Armor_of_Agathys_PjuAKxlpM4l9zrbi.json), [Death Armor (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Death_Armor_rJ5azVRGXqJwi1Xx.json), [Fire Shield (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Fire_Shield_WiFTWBHC4xTzkJ2i.json), [Heated Body (Metal Only) (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-automation-items/Heated_Body__Metal_Only__TCt88RQ6nmDa7iVv.json), [Shadow of Moil (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2014/Shadow_of_Moil_6KMnRNiTHBW0fSDJ.json)
+[Armor of Agathys (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Armor_of_Agathys_PjuAKxlpM4l9zrbi.json), [Death Armor (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Death_Armor_rJ5azVRGXqJwi1Xx.json), [Fire Aura (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Fire_Aura_VfeRRTWv9GlhfV7U.json), [Fire Shield (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Fire_Shield_WiFTWBHC4xTzkJ2i.json), [Heated Body (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Heated_Body_liIt2FXzwe4FN1AN.json), [Heated Body (Metal Only) (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-automation-items/Heated_Body__Metal_Only__TCt88RQ6nmDa7iVv.json), [Shadow of Moil (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2014/Shadow_of_Moil_6KMnRNiTHBW0fSDJ.json)
 
 </details>

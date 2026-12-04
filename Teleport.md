@@ -25,6 +25,7 @@ array of token ids to preselect companions.
 | **Companion Placement Range**<br>`companionPlacement` | Number | `0` | Each companion gets its own destination within this distance of the user's new space. 0 keeps their positions relative to the user. |
 | **Companions No Larger Than User**<br>`companionMaxSize` | On/Off | Off | Only allies no larger than the user can be chosen as companions. |
 | **Only Spaces Visited This Turn**<br>`visitedThisTurn` | On/Off | Off | On a self teleport, only allow spaces the user occupied earlier this turn. |
+| **Re-aim Out of Antimagic**<br>`antimagicReaim` | On/Off | Off | When the chosen space is in an area of antimagic, reopen the crosshair instead of failing the teleport. |
 | **Exclude the User**<br>`excludeUser` | On/Off | Off | On a self teleport, remove the user from the activity's targets. Use for areas centered on the space the user leaves. |
 
 ### Animations

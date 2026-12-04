@@ -20,8 +20,8 @@ owner is hostile to their target and near it.
 
 ## Used by
 
-<details><summary>3 CPR items</summary>
+<details><summary>4 CPR items</summary>
 
-[Improved Duplicity (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Improved_Duplicity_jKeJlYTisiVTPbht.json), [Rage of the Wilds (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Rage_of_the_Wilds_rrjtflJ5htu1U8ai.json), [Totem Spirit: Wolf (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Totem_Spirit__Wolf_jboVXm6wErVrWeNB.json)
+[Improved Duplicity (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Improved_Duplicity_jKeJlYTisiVTPbht.json), [Pack Tactics (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Pack_Tactics_c0qafyisW1ykLH24.json), [Rage of the Wilds (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Rage_of_the_Wilds_rrjtflJ5htu1U8ai.json), [Totem Spirit: Wolf (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Totem_Spirit__Wolf_jboVXm6wErVrWeNB.json)
 
 </details>
