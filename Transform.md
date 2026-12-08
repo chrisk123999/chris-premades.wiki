@@ -29,8 +29,8 @@ swap the target's images and grant items while it lasts.
 
 ## Used by
 
-<details><summary>1 CPR item</summary>
+<details><summary>5 CPR items</summary>
 
-[Bite (Wolf or Hybrid Form Only) (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Bite__Wolf_or_Hybrid_Form_Only__I1FUGu4wAB7kTDl1.json)
+[Bite (Wolf or Hybrid Form Only) (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Bite__Wolf_or_Hybrid_Form_Only__I1FUGu4wAB7kTDl1.json), [Shifting: Beasthide (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Shifting__Beasthide_mS2zdZtSCA9MTXjr.json), [Shifting: Longtooth (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Shifting__Longtooth_YXa7ZDHLcLAUf85h.json), [Shifting: Swiftstride (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Shifting__Swiftstride_xgDqJNjImmTf2f9R.json), [Shifting: Wildhunt (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Shifting__Wildhunt_oCFqAJeYlbqUYaFH.json)
 
 </details>

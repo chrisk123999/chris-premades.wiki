@@ -21,8 +21,8 @@ with the activity's own check. Declining the roll cancels the use.
 
 ## Used by
 
-<details><summary>4 CPR items</summary>
+<details><summary>5 CPR items</summary>
 
-[Grappler (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Grappler_Ou3V5p5GOJm1yLvE.json), [Insightful Fighting (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Insightful_Fighting_3aYiYvYtydsPLKSd.json), [Shove (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-misc-2014/Shove_ga6foNaesV3UJFKm.json), [Soul of Deceit (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Soul_of_Deceit_TrfZKMPPCVSuGQvu.json)
+[Body Thief (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Body_Thief_fea7CEymLqa7teMC.json), [Grappler (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Grappler_Ou3V5p5GOJm1yLvE.json), [Insightful Fighting (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Insightful_Fighting_3aYiYvYtydsPLKSd.json), [Shove (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-misc-2014/Shove_ga6foNaesV3UJFKm.json), [Soul of Deceit (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Soul_of_Deceit_TrfZKMPPCVSuGQvu.json)
 
 </details>

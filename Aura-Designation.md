@@ -17,8 +17,8 @@ always unaffected. Pair it with the `notDesignatedBySource` aura filter on an au
 
 ## Used by
 
-<details><summary>2 CPR items</summary>
+<details><summary>4 CPR items</summary>
 
-[Cacophonic Shield (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Cacophonic_Shield_IOIMWWzNZny6v6Ze.json), [Spirit Guardians (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Spirit_Guardians_1Z3tR4yDPjQDHxbM.json)
+[Cacophonic Shield (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Cacophonic_Shield_IOIMWWzNZny6v6Ze.json), [Dirge (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Dirge_tVhfcMM8spOlYpGc.json), [Spellfire Storm (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Spellfire_Storm_pDwKAQ16dxzV3BBi.json), [Spirit Guardians (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Spirit_Guardians_1Z3tR4yDPjQDHxbM.json)
 
 </details>

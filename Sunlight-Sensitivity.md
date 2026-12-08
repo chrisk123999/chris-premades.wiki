@@ -25,8 +25,8 @@ and lowers the covered passive scores by 5. Initiative counts as a Dexterity che
 
 ## Used by
 
-<details><summary>3 CPR items</summary>
+<details><summary>4 CPR items</summary>
 
-[Stage 2 Flaw: Greater Sanguine Curse (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Stage_2_Flaw__Greater_Sanguine_Curse_CKNgiW7HwuYAz1gU.json), [Sunlight Sensitivity (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Sunlight_Sensitivity_aTiP1F9q4qa9Rfst.json), [Sunlight Weakness (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Sunlight_Weakness_AoZNuNrqrZmn44LO.json)
+[Light Sensitivity (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Light_Sensitivity_LSRTetUQecthdnIp.json), [Stage 2 Flaw: Greater Sanguine Curse (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Stage_2_Flaw__Greater_Sanguine_Curse_CKNgiW7HwuYAz1gU.json), [Sunlight Sensitivity (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Sunlight_Sensitivity_aTiP1F9q4qa9Rfst.json), [Sunlight Weakness (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Sunlight_Weakness_AoZNuNrqrZmn44LO.json)
 
 </details>

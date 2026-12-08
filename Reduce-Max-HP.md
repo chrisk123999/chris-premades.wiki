@@ -9,7 +9,7 @@ this item applied from it.
 
 | Identifier | Bound on | Runs on |
 | --- | --- | --- |
-| `reduceMaxHP` | activity | `activityRollFinished` |
+| `reduceMaxHP` | activity | `activityRollFinished`, `castEnchantmentRollFinished` |
 
 ## Options
 
@@ -26,8 +26,8 @@ this item applied from it.
 
 ## Used by
 
-<details><summary>4 CPR items</summary>
+<details><summary>5 CPR items</summary>
 
-[Bite (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Bite_9o9koG9c4CKVGaZM.json), [Bite (Bat or Vampire Form Only) (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Bite__Bat_or_Vampire_Form_Only__EVTLjiky5UWTSF4t.json), [Crimson Lash Blade (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-automation-items/Crimson_Lash_Blade_ltKwNXraCOmygfgF.json), [Rotting Fist (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Rotting_Fist_8AyF7wf6ZLNXItgb.json)
+[Bite (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Bite_9o9koG9c4CKVGaZM.json), [Bite (Bat or Vampire Form Only) (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Bite__Bat_or_Vampire_Form_Only__EVTLjiky5UWTSF4t.json), [Crimson Lash Blade (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-automation-items/Crimson_Lash_Blade_ltKwNXraCOmygfgF.json), [Nightmare Haunting (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Nightmare_Haunting_n4ffYrO8q3fKRnQD.json), [Rotting Fist (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Rotting_Fist_8AyF7wf6ZLNXItgb.json)
 
 </details>

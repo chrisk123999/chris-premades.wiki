@@ -22,8 +22,8 @@ once the owner's reaction is spent.
 
 ## Used by
 
-<details><summary>1 CPR item</summary>
+<details><summary>2 CPR items</summary>
 
-[Misdirection (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Misdirection_PtwClfjULdIbc1Xj.json)
+[Misdirection (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Misdirection_PtwClfjULdIbc1Xj.json), [Redirect Attack (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Redirect_Attack_mXbkEpeb886JTk11.json)
 
 </details>

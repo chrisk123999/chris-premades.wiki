@@ -22,7 +22,7 @@ Generic macros are configurable automations that any item, activity or effect ca
 | Generic | Description | Bound on |
 | --- | --- | --- |
 | [Choice Remove Condition](../wiki/Choice-Remove-Condition)<br>Remove Condition Choice: `choiceRemoveCondition`<br>Remove Condition Choice on Condition Gained: `conditionGainedChoiceRemoveCondition`<br>Remove Condition Choice at Turn End: `turnEndChoiceRemoveCondition`<br>Remove Condition Choice at Turn Start: `turnStartChoiceRemoveCondition` | Prompts to remove chosen conditions from the activity's user or its target after the activity rolls. | activity |
-| [Effect Immunity](../wiki/Effect-Immunity)<br>`effectImmunity` | Skips targets that already have an effect from this item. | activity |
+| [Effect Immunity](../wiki/Effect-Immunity)<br>`effectImmunity` | Skips targets that already have an effect from this item, or only the immunity effect with Skip Affected off. | activity |
 | [Engulf](../wiki/Engulf)<br>Engulf: `engulf`<br>Engulf Escape: `engulfEscape` | Engulfs each target the activity hits, or each target when it has no attack, by copying the chosen effect onto it. | activity |
 | [Grapple](../wiki/Grapple)<br>Grapple: `grapple`<br>Grapple on Hit: `grappleOnHit` | Attempts to grapple each target before the activity rolls. | activity |
 | [Prone on Fail](../wiki/Prone-on-Fail)<br>`proneOnFail` | Knocks prone each target that fails the activity's save. | activity |
@@ -62,18 +62,20 @@ Generic macros are configurable automations that any item, activity or effect ca
 | [Feat Ability](../wiki/Feat-Ability)<br>`featAbility` | Uses the ability chosen in a feat's Ability Score Improvement for the item's save DCs, attack rolls and cast spells. | item |
 | [Firearm](../wiki/Firearm)<br>`firearm` | Applies firearm rules and the explosive, recoil and blaring weapon properties to the weapon. | item |
 | [Gaze](../wiki/Gaze)<br>`gaze` | Rolls the item's save activity against an enemy that starts its turn within range while it and the owner can see each other. | item |
+| [Granted Action](../wiki/Granted-Action)<br>`grantedAction` | Uses one of the chosen generic actions instead of this activity, with the action's activation changed to this activity's or the configured one. | activity |
 | [Grapple Attack Advantage](../wiki/Grapple-Attack-Advantage)<br>`grappleAttackAdvantage` | Grants advantage on attack rolls when every target is grappled by the attacker. | effect, item |
 | [Grapple Size Bonus](../wiki/Grapple-Size-Bonus)<br>`grappleSizeBonus` | Counts the actor as larger when checking which creatures it can grapple or shove. | effect, item |
 | [Hide](../wiki/Hide)<br>`hide` | Gives the user the Hiding status once the check finishes, unless the check failed. | activity |
 | [Ignore Cover](../wiki/Ignore-Cover)<br>`ignoreCover` | Lets the actor's single-target attacks ignore cover up to the chosen level by adding an attack bonus equal to the target's cover bonus. | effect, item |
 | [Immune Auto Succeed](../wiki/Immune-Auto-Succeed)<br>`immuneAutoSucceed` | Targets immune to a condition this activity applies automatically succeed on its check or save. | activity |
 | [Inherit Cast Level](../wiki/Inherit-Cast-Level)<br>`inheritCastLevel` | Uses a follow-up activity at the level its concentration spell was cast at and skips the configuration dialog. | activity |
+| [Jump Modifier](../wiki/Jump-Modifier)<br>`jumpModifier` | Changes the distance of the Jump action's jumps while the creature has this item or active effect. | effect, item |
 | [Language Choice](../wiki/Language-Choice)<br>`languageChoice` | Prompts for languages the actor doesn't know and grants the chosen ones with an effect on the actor. | activity |
 | [Lifesteal](../wiki/Lifesteal)<br>`lifesteal` | Heals the attacker by the damage of the chosen types that the activity's targets take, up to the hit points each target actually lost. | activity |
-| [Move Targets](../wiki/Move-Targets)<br>`moveTargets` | Lets each target of the activity move once the roll finishes, without provoking opportunity attacks. | activity |
+| [Move Targets](../wiki/Move-Targets)<br>`moveTargets` | Lets each target of the activity, or its user, move once the roll finishes, without provoking opportunity attacks. | activity |
 | [Pack Tactics](../wiki/Pack-Tactics)<br>`packTactics` | Grants advantage on attack rolls against a target that is near one of the attacker's allies. | effect, activity, item |
 | [Prevent Death](../wiki/Prevent-Death)<br>`preventDeath` | Offers to use this item when a hit would drop a creature from above 0 hit points to 0, and keeps it above 0 instead. | item |
-| [Proficiency Choice](../wiki/Proficiency-Choice)<br>`proficiencyChoice` | Prompts for a skill, tool or saving throw for each target once the roll finishes, then applies an effect built around the choice. | activity |
+| [Proficiency Choice](../wiki/Proficiency-Choice)<br>`proficiencyChoice` | Prompts for a skill, tool, weapon or saving throw for each target once the roll finishes, then applies an effect built around the choice. | activity |
 | [Reduce Max HP](../wiki/Reduce-Max-HP)<br>`reduceMaxHP` | Reduces the hit point maximum of the activity's targets by the damage dealt or by a rolled formula, once at least one target is hit. | activity |
 | [Regeneration](../wiki/Regeneration)<br>`regeneration` | Rolls the item's healing activity at the start of its owner's turn unless the owner is at full hit points or immune to healing. | item |
 | [Require Tools](../wiki/Require-Tools)<br>`requireTools` | Cancels the activity, and spells cast through it, unless the user has one of the listed tools. | activity |
@@ -102,6 +104,7 @@ Generic macros are configurable automations that any item, activity or effect ca
 | [Contested Check](../wiki/Contested-Check)<br>`contestedCheck` | Rolls a skill or ability check for the user and sets the activity's check DC to the result, so targets contest it with the activity's own check. | activity |
 | [Context Advantage](../wiki/Context-Advantage)<br>`contextAdvantage` | Offers advantage as a roll option on the chosen ability checks, saving throws, skill checks and tool checks. | effect, item |
 | [Heroic Inspiration](../wiki/Heroic-Inspiration)<br>`heroicInspiration` | Gives Heroic Inspiration to the activity's user or its targets. | activity |
+| [Hit Dice Formula](../wiki/Hit-Dice-Formula)<br>`hitDice` | Modifies the hit dice formula. | effect, item |
 | [Sunlight Sensitivity](../wiki/Sunlight-Sensitivity)<br>`sunlightSensitivity` | Gives disadvantage on attacks and the chosen checks and saves while the owner's token stands in the chosen light, and lowers the covered passive scores by 5. | effect, item |
 
 ## Summons
@@ -138,6 +141,7 @@ Generic macros are configurable automations that any item, activity or effect ca
 | Generic | Description | Bound on |
 | --- | --- | --- |
 | [Action Dismissal](../wiki/Action-Dismissal)<br>`actionDismissal` | Deletes the item once it is used. | item |
+| [Choose Automation Variant](../wiki/Choose-Automation-Variant)<br>`chooseAutomationVariant` | Some features offer a one-time choice of several different abilities, but content modules provide the item under one identifier. | item |
 | [Remove Region](../wiki/Remove-Region)<br>`removeRegion` | Deletes the effect at the next turn change in combat. | effect |
 | [Skill Ability](../wiki/Skill-Ability)<br>`skillAbility` | Checks with the selected skills use whichever selected ability gives the highest modifier, counting ability check bonuses. | item |
 | [Spell Slot Recovery](../wiki/Spell-Slot-Recovery)<br>`spellSlotRecovery` | Lets the user pick expended spell slots to recover once the activity's roll finishes, up to a total number of slot levels and no higher than a maximum slot level. | activity |

@@ -18,8 +18,8 @@ A failed save with no rolled total, such as an automatic failure, does not count
 
 ## Used by
 
-<details><summary>1 CPR item</summary>
+<details><summary>3 CPR items</summary>
 
-[Petrifying Gaze (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Petrifying_Gaze_3NiGK3eOkIIsJ2jy.json)
+[Gibbering (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Gibbering_EcpZhlxsXe8s1p4Y.json), [Petrifying Gaze (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Petrifying_Gaze_3NiGK3eOkIIsJ2jy.json), [Shortbow (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Shortbow_VmW7Apix7TmewTku.json)
 
 </details>
