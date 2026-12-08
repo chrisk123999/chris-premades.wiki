@@ -17,7 +17,7 @@ property `damageBonusToOneRoll`, keyed by the bonus document's uuid, as `{formul
 | **Damage Bonus**<br>`bonus` | Formula |  | Formula rolled and added to the matching damage or healing roll. |
 | **Contextual**<br>`contextual` | On/Off | Off | This bonus always applies when its conditions are met, but may still prompt for damage type or target. |
 | **Bonus Damage Type**<br>`bonusDamageType` | Choices |  | Damage types to offer as choices for this bonus. |
-| **Apply To**<br>`applyTo` | Choice | `damage` | This bonus applies to damage, healing, or both. Choices: DND5E.HEAL.Type.HealingShort, DND5E.Damage, DND5E.DistAny. |
+| **Apply To**<br>`applyTo` | Choice | `damage` | This bonus applies to damage, healing, or both. Choices: Healing, Damage, Any. |
 | **Attack Type**<br>`attackType` | Choice |  | Only attacks of this type are affected. |
 | **Include Thrown Ranged Attacks**<br>`thrownRanged` | On/Off | Off | Also trigger for ranged weapon attacks made with a thrown weapon. |
 | **Damage Type**<br>`damageType` | Choices |  | Limit this feature by a list of dealt damage types. |

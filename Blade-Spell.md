@@ -19,7 +19,7 @@ gain extra damage dice. A weapon with `weaponAnimation` plays its own animation 
 | **Activity**<br>`activityId` | Activity |  | Only run when this activity is used. Leave blank to run on any activity. |
 | **Melee Weapons Only**<br>`meleeOnly` | On/Off | On | Only offer equipped melee weapons. |
 | **Proficient Weapons Only**<br>`proficientOnly` | On/Off | Off | Only offer weapons the caster is proficient with. |
-| **Ability**<br>`ability` | Choice | `default` | Ability used for the weapon's attack and damage rolls. Spellcasting uses this spell's spellcasting ability. Choices: DND5E.Default, DND5E.SpellAbility. |
+| **Ability**<br>`ability` | Choice | `default` | Ability used for the weapon's attack and damage rolls. Spellcasting uses this spell's spellcasting ability. Choices: Default, Spellcasting Ability. |
 | **Damage Types**<br>`damageTypes` | Choices |  | Damage types that can replace the weapon's damage type. |
 | **Optional Damage Replacement**<br>`optionalDamageReplacement` | On/Off | Off | Let the caster keep the weapon's normal damage type. |
 | **Extra Dice Formula**<br>`bonusDamageDieFormula` | Formula |  | Formula for the number of extra damage dice. Leave blank to use cantrip scaling. |

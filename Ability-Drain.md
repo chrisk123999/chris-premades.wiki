@@ -15,7 +15,7 @@ a score of 0 marks the target dead.
 | --- | --- | --- | --- |
 | **Ability**<br>`ability` | Choice | `str` | Ability score that is lowered. |
 | **Formula**<br>`formula` | Formula | `1d4` | Rolled for each target. Its total lowers the score. |
-| **Ends On**<br>`expire` | Choice | `short` | The rest that ends the reduction. A short rest ending also covers long rests. Choices: DND5E.REST.Short.Label, DND5E.REST.Long.Label, None. |
+| **Ends On**<br>`expire` | Choice | `short` | The rest that ends the reduction. A short rest ending also covers long rests. Choices: Short Rest, Long Rest, None. |
 
 ## Used by
 
