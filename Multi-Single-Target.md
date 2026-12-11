@@ -3,7 +3,9 @@
 # Multi Single Target
 
 Splits a rolled number of single-target attacks among the activity's targets and rolls the attack activity once per
-attack. Each target can be offered a reaction spell before its attacks. The rolled attacks carry the
+attack. Active effects on the user that add to `flags.chris-premades.multiSingleTarget.<item identifier>` add to the
+number of attacks.
+Each target can be offered a reaction spell before its attacks. The rolled attacks carry the
 `chris-premades.multiSingleTarget` workflow option with the number of attacks remaining.
 
 | Identifier | Bound on | Runs on |
@@ -17,7 +19,7 @@ attack. Each target can be offered a reaction spell before its attacks. The roll
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
 | **Activity**<br>`activityId` | Activity |  | The attacks are only made when this activity is used. |
-| **Formula**<br>`formula` | Formula | `@item.level` | Number of attacks. @item.level uses the cast level and @scaling uses the spell's scaling value. |
+| **Formula**<br>`formula` | Formula | `@item.level` | Number of attacks, where @item.level is the cast level, @scaling is the spell's scaling value, and an effect adding to flags.chris-premades.multiSingleTarget.<item identifier> on the caster adds more. |
 | **Skip Dead And Unconscious**<br>`skipDeadAndUnconscious` | On/Off | On | Targets at 0 hit points get no further attacks. |
 | **Attack Activity**<br>`attackActivityId` | Activity |  | Activity rolled once for each attack. |
 | **Reaction Item Identifiers**<br>`reactionItemIdentifiers` | Select Identifiers |  | Spells each target is offered as a reaction before its attacks. |

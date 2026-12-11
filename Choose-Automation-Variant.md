@@ -14,6 +14,7 @@ when the item with this macro is added to a character, munched or catkitted.
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
+| **DDBI Only**<br>`ddbiOnly` | On/Off | On | Ignore this macro if the attached item was not provided by DDBI. |
 | **Identifiers**<br>`identifiers` | Select Identifiers |  | Identifiers for each item variant. |
 
 ## Used by

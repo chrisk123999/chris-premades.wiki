@@ -20,8 +20,8 @@ on attacks against the owner.
 
 ## Used by
 
-<details><summary>2 CPR items</summary>
+<details><summary>3 CPR items</summary>
 
-[Petrifying Gaze (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Petrifying_Gaze_3NiGK3eOkIIsJ2jy.json), [Petrifying Gaze (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Petrifying_Gaze_AHPDsU3fVV4BnJKZ.json)
+[Death Gaze (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Death_Gaze_X04Cyao3WfXvvkjd.json), [Petrifying Gaze (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Petrifying_Gaze_3NiGK3eOkIIsJ2jy.json), [Petrifying Gaze (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Petrifying_Gaze_AHPDsU3fVV4BnJKZ.json)
 
 </details>

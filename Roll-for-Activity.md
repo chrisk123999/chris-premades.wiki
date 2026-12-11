@@ -18,8 +18,8 @@ targets. With Reroll on, an outcome with no uses left rolls the activity again.
 
 ## Used by
 
-<details><summary>3 CPR items</summary>
+<details><summary>4 CPR items</summary>
 
-[Chaos Blade (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Chaos_Blade_2yk63B6ebvyxNcgC.json), [Chaos Claw (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Chaos_Claw_cuIp5hoyIBrPeD8j.json), [Chaos Staff (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Chaos_Staff_PmUG1IZhFsbf4bPu.json)
+[Chaos Blade (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Chaos_Blade_2yk63B6ebvyxNcgC.json), [Chaos Claw (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Chaos_Claw_cuIp5hoyIBrPeD8j.json), [Chaos Staff (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Chaos_Staff_PmUG1IZhFsbf4bPu.json), [Malfunction (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Malfunction_s94oPqRNmflXg1KL.json)
 
 </details>

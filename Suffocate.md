@@ -17,8 +17,8 @@ ends with the chosen effect.
 
 ## Used by
 
-<details><summary>2 CPR items</summary>
+<details><summary>3 CPR items</summary>
 
-[Crush (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Crush_bu4EvX0A2a8RLzhl.json), [Engulf (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Engulf_mOz86Xd8Y4YOtEOx.json)
+[Crush (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Crush_bu4EvX0A2a8RLzhl.json), [Engulf (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Engulf_mOz86Xd8Y4YOtEOx.json), [Smother (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Smother_tROeGirB5ceQ3pDx.json)
 
 </details>

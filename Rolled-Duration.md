@@ -17,8 +17,8 @@ Rolls the effect's duration when the effect is created and posts the roll to cha
 
 ## Used by
 
-<details><summary>2 CPR items</summary>
+<details><summary>3 CPR items</summary>
 
-[Potion of Diminution (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-equipment-2024/Potion_of_Diminution_pzNME6BCjsHzZ7Ca.json), [Potion of Growth (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-equipment-2014/Potion_of_Growth_qtfLwSl7icPe2wWS.json)
+[Bite (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Bite_aEQ0lSB39cMMvMIQ.json), [Potion of Diminution (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-equipment-2024/Potion_of_Diminution_pzNME6BCjsHzZ7Ca.json), [Potion of Growth (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-equipment-2014/Potion_of_Growth_qtfLwSl7icPe2wWS.json)
 
 </details>

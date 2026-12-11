@@ -23,8 +23,8 @@ Follow-Up Item against a prone target. One charge per turn, in combat only.
 
 ## Used by
 
-<details><summary>4 CPR items</summary>
+<details><summary>8 CPR items</summary>
 
-[Beast's Strike (Land) (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-automation-items/Beast_s_Strike__Land__6swFNQM6iWf9tWQ8.json), [Claw (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Claw_7ERei4ql3N6P4Fr9.json), [Gore (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Gore_FqFCwI6Kt1AnRYYh.json), [Tusk (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Tusk_R5RR5863LHTXJ4Qy.json)
+[Beast's Strike (Land) (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-automation-items/Beast_s_Strike__Land__6swFNQM6iWf9tWQ8.json), [Claw (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Claw_7ERei4ql3N6P4Fr9.json), [Gore (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Gore_FqFCwI6Kt1AnRYYh.json), [Javelin (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Javelin_yJN4uKbeYPVTA3YI.json), [Pike (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Pike_fiEgRbFMSON2H9EF.json), [Talon (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Talon_7LzfwKsly3wLKn0b.json), [Talons (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Talons_UNjO2e7IF7YOkQ9x.json), [Tusk (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Tusk_R5RR5863LHTXJ4Qy.json)
 
 </details>

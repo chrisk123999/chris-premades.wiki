@@ -19,7 +19,7 @@ the base die rather than rolling.
 | **Minimum Roll**<br>`minimum` | Number | `-1` | Change the minimum possible result. A setting less than 0 retains the DND default. The highest value is used when many macros set a minimum. |
 | **Maximize**<br>`maximize` | On/Off | Off | Replace the die term with the value of its highest face. |
 | **Multiplier**<br>`multiplier` | Number | `-1` | Add a multiplier to the end of the formula. This stacks with multipliers from other sources. A setting less than 0 is ignored. |
-| **Single Use**<br>`singleUse` | On/Off | Off | An active effect holding this macro will be deleted once used. |
+| **Single Use**<br>`singleUse` | On/Off | Off | An active effect holding this macro will be deleted when the next hit die is rolled. |
 
 ## Used by
 

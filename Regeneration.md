@@ -24,6 +24,6 @@ hit points stays alive until a turn where it doesn't regenerate.
 
 <details><summary>1 CPR item</summary>
 
-[Regeneration (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Regeneration_Hfn5I1O4NEqBXvAR.json)
+[Regeneration (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Regeneration_HHkaIpW7pHZZr4wL.json)
 
 </details>

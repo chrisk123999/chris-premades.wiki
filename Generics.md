@@ -36,7 +36,8 @@ Generic macros are configurable automations that any item, activity or effect ca
 | --- | --- | --- |
 | [Attack Rider](../wiki/Attack-Rider)<br>`attackRider` | Offers this activity as an optional damage bonus when an attack hits, then rolls the activity on the hit targets. | activity |
 | [Blade Spell](../wiki/Blade-Spell)<br>`bladeSpell` | Makes an attack with one of the caster's equipped weapons against a single target, then applies effects and activities to the hit target and to chosen creatures near it. | item |
-| [Damage Bonus to One Roll](../wiki/Damage-Bonus-to-One-Roll)<br>`damageBonusToOneRoll` | Adds a bonus formula to the actor's matching damage or healing rolls, either offered as an optional bonus or applied automatically. | effect, item |
+| [Damage Bonus](../wiki/Damage-Bonus)<br>`damageBonus` | Adds a bonus formula to the actor's matching damage or healing rolls, either offered as an optional bonus or applied automatically. | effect, item |
+| [Falling Attack](../wiki/Falling-Attack)<br>`fallingAttack` | The user falls onto its target, using the rule for falling onto a creature unless a stat block option is set. | activity |
 | [Modify Next Damage](../wiki/Modify-Next-Damage)<br>`modifyNextDamage` | Maximizes or doubles the next damage roll made by the actor that has this effect, or the next damage roll that hits it. | effect |
 | [Movement Bonus Activity](../wiki/Movement-Bonus-Activity)<br>`movementBonusActivity` | After a straight-line move toward the target, a hit adds bonus damage and rolls follow-up activities, then offers the Follow-Up Item against a prone target. | activity |
 | [Negate Damage from Effect](../wiki/Negate-Damage-from-Effect)<br>`negateDamageFromEffect` | Negates the item's damage to each target that has an effect with one of the chosen identifiers. | item |
@@ -51,11 +52,11 @@ Generic macros are configurable automations that any item, activity or effect ca
 | Generic | Description | Bound on |
 | --- | --- | --- |
 | [Ability Drain](../wiki/Ability-Drain)<br>`abilityDrain` | Lowers an ability score of each hit target, or each target that fails the save, by a rolled amount. | activity |
-| [Effect Triggers](../wiki/Effect-Triggers)<br>Activity on Effect Expiry: `activityOnEffectExpiry`<br>Activity on Rest: `activityOnRest`<br>Damage on Turn Start (Stacking): `damageTurnStart`<br>Damage on Turn Start: `damageTurnStartEffect`<br>Die at 0 Hit Points: `dieAtZeroHP`<br>Reroll Save on Damage: `rerollSaveOnDamage`<br>Time Trigger: `timeTrigger` | Rolls the chosen activities of the effect's origin item against the effect's owner when the effect is deleted. | effect, activity |
+| [Effect Triggers](../wiki/Effect-Triggers)<br>Activity on Effect Expiry: `activityOnEffectExpiry`<br>Activity on Rest: `activityOnRest`<br>Damage on Turn Start (Stacking): `damageTurnStart`<br>Damage on Turn Start: `damageTurnStartEffect`<br>Die at 0 Hit Points: `dieAtZeroHP`<br>Reroll Save on Damage: `rerollSaveOnDamage`<br>Time Trigger: `timeTrigger` | Rolls the chosen activities of the effect's origin item against the effect's owner when the effect is deleted. | effect, activity, item |
 | [Banish](../wiki/Banish)<br>`banish` | Hides the affected actor's tokens while the effect exists and reveals them when it is deleted. | effect |
 | [Berserk](../wiki/Berserk)<br>`berserk` | At the start of its owner's turn, rolls the item's activity while the owner is at or below the hit point threshold or Bloodied. | item |
 | [Breathing](../wiki/Breathing)<br>`breathing` | Lets the creature that has this item or active effect breathe water, or not need to breathe at all. | effect, item |
-| [Condition Auto Save](../wiki/Condition-Auto-Save)<br>`conditionAutoSave` | Makes the actor automatically succeed on saving throws against activities that apply one of the chosen conditions. | item |
+| [Condition Auto Save](../wiki/Condition-Auto-Save)<br>`conditionAutoSave` | Makes the actor automatically succeed on saving throws against activities that apply one of the chosen conditions, or against activities with one of the chosen identifiers. | item |
 | [End if Unaffected](../wiki/End-if-Unaffected)<br>`endIfUnaffected` | Ends the caster's concentration on this item when a use leaves no creature affected. | item, activity |
 | [Environment](../wiki/Environment)<br>`environment` | Applies environment effects to tokens in this scene, level or region, and removes them once the token is in no matching area. | scene, level, region |
 | [Failed By Amount](../wiki/Failed-By-Amount)<br>`failedByAmount` | Rolls the trigger activities against each target that failed the activity's save by at least the configured amount. | activity |
@@ -78,6 +79,7 @@ Generic macros are configurable automations that any item, activity or effect ca
 | [Proficiency Choice](../wiki/Proficiency-Choice)<br>`proficiencyChoice` | Prompts for a skill, tool, weapon or saving throw for each target once the roll finishes, then applies an effect built around the choice. | activity |
 | [Reduce Max HP](../wiki/Reduce-Max-HP)<br>`reduceMaxHP` | Reduces the hit point maximum of the activity's targets by the damage dealt or by a rolled formula, once at least one target is hit. | activity |
 | [Regeneration](../wiki/Regeneration)<br>`regeneration` | Rolls the item's healing activity at the start of its owner's turn unless the owner is at full hit points or immune to healing. | item |
+| [Require Effect](../wiki/Require-Effect)<br>`requireEffect` | Cancels the activity unless its user has an effect with one of the listed identifiers. | activity |
 | [Require Tools](../wiki/Require-Tools)<br>`requireTools` | Cancels the activity, and spells cast through it, unless the user has one of the listed tools. | activity |
 | [Roll for Activity](../wiki/Roll-for-Activity)<br>`rollForActivity` | Rolls the other activities of the item whose names contain the activity's utility roll total, against the same targets. | activity |
 | [Rolled Duration](../wiki/Rolled-Duration)<br>`rolledDuration` | Rolls the effect's duration when the effect is created and posts the roll to chat. | effect |
@@ -134,7 +136,7 @@ Generic macros are configurable automations that any item, activity or effect ca
 | [Special Item Use](../wiki/Special-Item-Use)<br>`specialItemUse` | Uses an activity from another of the user's items on the same targets once the roll finishes. | activity |
 | [Stored Item](../wiki/Stored-Item)<br>`storedItem` | When the item is used, creates the item or creatures it stores, such as the contents of a patch or card. | item |
 | [Use on Death](../wiki/Use-on-Death)<br>`useOnDeath` | Uses this item when its owner gains one of the chosen statuses. | item |
-| [Use on Event](../wiki/Use-on-Event)<br>`useOnEvent` | Uses the activity after a rest, at the start or end of its owner's turn, on initiative, after its owner uses another item, when a nearby creature ends its turn, or after its owner takes damage. | activity |
+| [Use on Event](../wiki/Use-on-Event)<br>`useOnEvent` | Uses the activity after a rest, at the start or end of its owner's turn, on initiative, after its owner uses another item, when a nearby creature ends its turn, or after its owner takes damage, optionally at least Damage Threshold without dropping to 0 hit points. | activity |
 
 ## Utility
 
@@ -142,6 +144,7 @@ Generic macros are configurable automations that any item, activity or effect ca
 | --- | --- | --- |
 | [Action Dismissal](../wiki/Action-Dismissal)<br>`actionDismissal` | Deletes the item once it is used. | item |
 | [Choose Automation Variant](../wiki/Choose-Automation-Variant)<br>`chooseAutomationVariant` | Some features offer a one-time choice of several different abilities, but content modules provide the item under one identifier. | item |
+| [Remove DDBI Extras](../wiki/Remove-DDBI-Extras)<br>`removeDDBIExtras` | Deletes items from the specified list of identifiers when the attached item is munched, catkitted or added to a character. | item |
 | [Remove Region](../wiki/Remove-Region)<br>`removeRegion` | Deletes the effect at the next turn change in combat. | effect |
 | [Skill Ability](../wiki/Skill-Ability)<br>`skillAbility` | Checks with the selected skills use whichever selected ability gives the highest modifier, counting ability check bonuses. | item |
 | [Spell Slot Recovery](../wiki/Spell-Slot-Recovery)<br>`spellSlotRecovery` | Lets the user pick expended spell slots to recover once the activity's roll finishes, up to a total number of slot levels and no higher than a maximum slot level. | activity |
