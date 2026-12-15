@@ -20,6 +20,6 @@ levels and no higher than a maximum slot level.
 
 <details><summary>1 CPR item</summary>
 
-[Natural Recovery (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Natural_Recovery_VBBNj5SwPKdq9siC.json)
+[Natural Recovery (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Natural_Recovery_VBBNj5SwPKdq9siC.json)
 
 </details>

@@ -35,8 +35,8 @@ Each target can be offered a reaction spell before its attacks. The rolled attac
 
 ## Used by
 
-<details><summary>5 CPR items</summary>
+<details><summary>6 CPR items</summary>
 
-[Darkbolt (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2014/Darkbolt_QDswIqiFwQPsSO4p.json), [Eldritch Blast (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Eldritch_Blast_GIWWhOqWKRVbotF0.json), [Magic Missile (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Magic_Missile_7ogMag9zkOqfjt2p.json), [Scorching Ray (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Scorching_Ray_b5QjV4tsv31a9vmL.json), [Spellfire Flare (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Spellfire_Flare_nY8v7uVD3GM2qgWG.json)
+[Aegir's Breath (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Aegir_s_Breath_jQn0VRLly1DCp1Ei.json), [Darkbolt (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2014/Darkbolt_QDswIqiFwQPsSO4p.json), [Eldritch Blast (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Eldritch_Blast_GIWWhOqWKRVbotF0.json), [Magic Missile (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Magic_Missile_7ogMag9zkOqfjt2p.json), [Scorching Ray (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Scorching_Ray_b5QjV4tsv31a9vmL.json), [Spellfire Flare (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Spellfire_Flare_nY8v7uVD3GM2qgWG.json)
 
 </details>

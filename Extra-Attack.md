@@ -34,8 +34,8 @@ A result of 0 from the `actorExtraAttack` called event cancels all of them.
 
 ## Used by
 
-<details><summary>5 CPR items</summary>
+<details><summary>6 CPR items</summary>
 
-[Fisticuffs (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Fisticuffs_5hJ97ihgg68TUVrp.json), [Ki (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Ki_02NOkS9NWeMjIdrz.json), [Monk's Focus (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Monk_s_Focus_dV2JQJKDn469bcF7.json), [Moxie (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Moxie_Wbgm3vM6bhzctehv.json), [Thunderous Strike (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Thunderous_Strike_1dRIxLELDk749ak8.json)
+[Cloak of Shadows (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Cloak_of_Shadows_h0Gheeq8bA6Lt5pH.json), [Fisticuffs (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Fisticuffs_5hJ97ihgg68TUVrp.json), [Ki (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Ki_02NOkS9NWeMjIdrz.json), [Monk's Focus (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Monk_s_Focus_dV2JQJKDn469bcF7.json), [Moxie (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Moxie_Wbgm3vM6bhzctehv.json), [Thunderous Strike (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2014/Thunderous_Strike_1dRIxLELDk749ak8.json)
 
 </details>
