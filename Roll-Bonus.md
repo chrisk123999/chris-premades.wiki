@@ -20,13 +20,13 @@ offered on rolls made by other creatures within range, while the owner still has
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
-| **Formula**<br>`bonus` | Formula |  | Formula added to the roll when this bonus is taken. |
+| **Formula**<br>`bonus` | Formula |  | Formula added to the roll when this bonus is taken. @scaling is the chosen scaling. |
 | **Phase**<br>`phase` | Choice | `postResult` | When this bonus is offered during the roll. |
 | **Abilities**<br>`ability` | Choices |  | Limit this bonus to a list of abilities. |
 | **Optional**<br>`optional` | On/Off | On | Prompt before the bonus is added, rather than always adding it. |
 | **Roll Activity**<br>`rollActivity` | Activity |  | Roll this activity when used. |
 | **Roll Item**<br>`rollItem` | On/Off | Off | Roll this item when used. |
-| **Use Activity Costs**<br>`useActivityCosts` | On/Off | Off | Only offer this bonus when its costs can be paid. |
+| **Use Activity Costs**<br>`useActivityCosts` | On/Off | Off | Pay the activity's costs when this bonus is used, and only offer it when they can be paid. |
 | **Activity on Failure**<br>`failActivity` | Activity |  | With Consume On Success, roll this activity with its costs when the roll fails. |
 | **Consume On Success**<br>`consumeSuccessOnly` | On/Off | Off | Costs are consumed only if the roll succeeds with the bonus. |
 | **Remove Effect on Use**<br>`removeEffect` | On/Off | Off | When this bonus sits on an effect, delete the effect once the bonus is used. |

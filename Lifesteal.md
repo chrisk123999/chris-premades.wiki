@@ -3,23 +3,33 @@
 
 # Lifesteal
 
-Heals the attacker by the damage of the chosen types that the activity's targets take, up to the hit points each
-target actually lost. On an attack activity, only targets it hit count.
+Heals the attacker by a percentage of the damage dealt, or by a formula per target.
 
 | Identifier | Bound on | Runs on |
 | --- | --- | --- |
-| `lifesteal` | activity | `activityRollFinished` |
+| `lifesteal` | activity, item, effect | `activityRollFinished`, `actorRollFinished` |
 
 ## Options
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
-| **Damage Type**<br>`damageTypes` | Choices |  | Only damage of these types heals the attacker. Empty counts every type. |
+| **Damage Types**<br>`damageTypes` | Choices |  | Only damage of these types heals the attacker. Empty counts every type. |
+| **Percentage**<br>`percentage` | Number | `100` | Percent of the damage or formula total that heals the attacker. |
+| **Formula**<br>`formula` | Formula |  | Formula rolled once and counted for each target, used instead of the damage dealt. |
+| **Display Formula Roll**<br>`displayFormulaRoll` | On/Off | On | Show the formula roll in chat. |
+| **Healing Type**<br>`healingType` | Choice | `healing` | Whether the attacker regains hit points or gains temporary hit points. |
+| **Excess Healing as Temp HP**<br>`excessAsTemp` | On/Off | Off | Healing above the attacker's hit point maximum becomes temporary hit points. |
+| **Critical Only**<br>`criticalOnly` | On/Off | Off | Only critical hits heal the attacker. |
+| **Check Saves**<br>`checkSaves` | On/Off | Off | Only targets that failed the save count. |
+| **Ignored Creature Types**<br>`ignoredCreatureTypes` | Choices |  | Targets of these creature types do not count. |
+| **Reduce Max HP**<br>`reduceMaxHP` | On/Off | Off | Reduce each target's hit point maximum by the damage it took, or by the formula. |
+| **Max HP Reduction Recovery**<br>`maxHPCure` | Choice | `longRest` | Rest that ends the hit point maximum reduction. Choices: None, Short Rest, Long Rest. |
+| **Valid Items**<br>`validItems` | Choices | `thisItem` | On an item or effect, which of the owner's uses heal it. Choices: This Item, Spells, Features, Other Items. |
 
 ## Used by
 
-<details><summary>2 CPR items</summary>
+<details><summary>3 CPR items</summary>
 
-[Bite (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Bite_9o9koG9c4CKVGaZM.json), [Bite (Bat or Vampire Form Only) (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Bite__Bat_or_Vampire_Form_Only__EVTLjiky5UWTSF4t.json)
+[Bite (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Bite_9o9koG9c4CKVGaZM.json), [Bite (Bat or Vampire Form Only) (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-monster-features-2024/Bite__Bat_or_Vampire_Form_Only__EVTLjiky5UWTSF4t.json), [Vampiric Touch (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/Vampiric_Touch_6ZnoNAyw39RH0w9K.json)
 
 </details>

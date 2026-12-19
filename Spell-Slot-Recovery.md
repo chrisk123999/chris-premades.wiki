@@ -3,8 +3,7 @@
 
 # Spell Slot Recovery
 
-Lets the user pick expended spell slots to recover once the activity's roll finishes, up to a total number of slot
-levels and no higher than a maximum slot level.
+Recovers expended spell slots chosen by the user, up to a maximum slot level.
 
 | Identifier | Bound on | Runs on |
 | --- | --- | --- |
@@ -14,13 +13,14 @@ levels and no higher than a maximum slot level.
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
-| **Formula**<br>`formula` | Formula |  | Total spell slot levels that can be recovered. |
-| **Max Level**<br>`maxSlotLevel` | Number | `5` | Highest spell slot level that can be recovered. |
+| **Formula**<br>`formula` | Formula |  | Total spell slot levels that can be recovered, or the number of slots in Slot Count mode. |
+| **Limit**<br>`mode` | Choice | `level` | Whether the formula limits the total slot levels or the number of slots recovered. Choices: Slot Levels, Slot Count. |
+| **Max Level**<br>`maxSlotLevel` | Formula | `5` | Highest spell slot level that can be recovered. |
 
 ## Used by
 
-<details><summary>1 CPR item</summary>
+<details><summary>4 CPR items</summary>
 
-[Natural Recovery (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Natural_Recovery_VBBNj5SwPKdq9siC.json)
+[Harness Divine Power (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Harness_Divine_Power_TDo97RIbT2Nsg4at.json), [Natural Recovery (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Natural_Recovery_VBBNj5SwPKdq9siC.json), [Pearl of Power (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-equipment-2024/Pearl_of_Power_1wusjiK9aGZ23olx.json), [Spell-Refueling Ring (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-equipment-2024/Spell_Refueling_Ring_fNOtb0krvdTJzdlQ.json)
 
 </details>

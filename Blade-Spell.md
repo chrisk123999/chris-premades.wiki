@@ -42,8 +42,8 @@ gain extra damage dice. A weapon with `weaponAnimation` plays its own animation 
 
 ## Used by
 
-<details><summary>3 CPR items</summary>
+<details><summary>4 CPR items</summary>
 
-[Booming Blade (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2014/Booming_Blade_GFKKf63d2F5OBjCX.json), [Green-Flame Blade (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2014/Green_Flame_Blade_thOwK2n5EXjV4iJr.json), [True Strike (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/True_Strike_qRXJYyQXej8O6EJ9.json)
+[Booming Blade (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2014/Booming_Blade_GFKKf63d2F5OBjCX.json), [Green-Flame Blade (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2014/Green_Flame_Blade_thOwK2n5EXjV4iJr.json), [True Strike (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2024/True_Strike_qRXJYyQXej8O6EJ9.json), [Vengeful Blade (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-spells-2014/Vengeful_Blade_FctKDcaqNOVcfkB3.json)
 
 </details>

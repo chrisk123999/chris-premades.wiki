@@ -19,8 +19,8 @@ them when used; on the item when added. Set on the item to update them on level 
 
 ## Used by
 
-<details><summary>3 CPR items</summary>
+<details><summary>4 CPR items</summary>
 
-[Circle Spells (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Circle_Spells_IBCm1GolPwbUPUsl.json), [Spell Breaker (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Spell_Breaker_yO4hbl6dfvBoYrFX.json), [Star Map (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Star_Map_58m408k83ftpbtra.json)
+[Circle Spells (2014)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2014/Circle_Spells_IBCm1GolPwbUPUsl.json), [Faithful Steed (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Faithful_Steed_RN7irOxcFWYlfVEc.json), [Spell Breaker (2024)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Spell_Breaker_yO4hbl6dfvBoYrFX.json), [Star Map (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Star_Map_58m408k83ftpbtra.json)
 
 </details>

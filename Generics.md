@@ -16,7 +16,7 @@ Generic macros are configurable automations that any item, activity or effect ca
 | Generic | Description | Bound on |
 | --- | --- | --- |
 | [Roll Bonus](../wiki/Roll-Bonus)<br>Attack Bonus: `attackBonus`<br>Check Bonus: `checkBonus`<br>Save Bonus: `saveBonus`<br>Skill Bonus: `skillBonus`<br>Tool Bonus: `toolBonus` | Offers a bonus formula on a d20 roll, with one variant each for attack rolls, ability checks, saving throws, skill checks and tool checks. | effect, activity, item |
-| [Reroll With Bonus](../wiki/Reroll-With-Bonus)<br>Reroll Check with Bonus: `rerollCheckWithBonus`<br>Reroll Save with Bonus: `rerollSaveWithBonus`<br>Reroll Skill with Bonus: `rerollSkillWithBonus`<br>Reroll Tool with Bonus: `rerollToolWithBonus` | Rerolls a d20 roll with an added bonus and keeps the new result, with one variant each for ability checks, saving throws, skill checks and tool checks. | item |
+| [Reroll With Bonus](../wiki/Reroll-With-Bonus)<br>Reroll Check with Bonus: `rerollCheckWithBonus`<br>Reroll Save with Bonus: `rerollSaveWithBonus`<br>Reroll Skill with Bonus: `rerollSkillWithBonus`<br>Reroll Tool with Bonus: `rerollToolWithBonus` | Rerolls a d20 roll with a bonus and keeps the new result, for the owner or an ally within range. | item |
 
 ## Conditions
 
@@ -30,7 +30,7 @@ Generic macros are configurable automations that any item, activity or effect ca
 | [Grapple](../wiki/Grapple)<br>Grapple: `grapple`<br>Grapple on Hit: `grappleOnHit` | Attempts to grapple each target before the activity rolls. | activity |
 | [Prone on Fail](../wiki/Prone-on-Fail)<br>`proneOnFail` | Knocks prone each target that fails the activity's save. | activity |
 | [Prone on Hit](../wiki/Prone-on-Hit)<br>`proneOnHit` | Knocks prone each target the activity hits. | activity |
-| [Source Save Disadvantage](../wiki/Source-Save-Disadvantage)<br>`sourceSaveDisadvantage` | The effect's bearer has disadvantage on its next save against a spell from the creature that applied the effect. | effect |
+| [Source Save Disadvantage](../wiki/Source-Save-Disadvantage)<br>`sourceSaveDisadvantage` | Gives the bearer disadvantage on saves against the applier's spells or Channel Divinity. | effect |
 | [Suffocate](../wiki/Suffocate)<br>`suffocate` | Starts Holding Breath on each target that has the chosen effect from this item after the activity rolls. | activity |
 | [Transform](../wiki/Transform)<br>`transform` | Copies the chosen effect onto each target the activity hits, or each target when it has no attack. | activity |
 | [Zero HPOn Fail](../wiki/Zero-HPOn-Fail)<br>`zeroHPOnFail` | Drops each target that fails the activity's save to 0 hit points. | activity |
@@ -80,7 +80,7 @@ Generic macros are configurable automations that any item, activity or effect ca
 | [Item Enchantment](../wiki/Item-Enchantment)<br>`itemEnchantment` | Enchants another item on the actor with the changes of one of this item's effects when this item is added. | item |
 | [Jump Modifier](../wiki/Jump-Modifier)<br>`jumpModifier` | Changes the distance of the Jump action's jumps while the creature has this item or active effect. | effect, item |
 | [Language Choice](../wiki/Language-Choice)<br>`languageChoice` | Prompts for languages the actor doesn't know and grants the chosen ones with an effect on the actor. | activity |
-| [Lifesteal](../wiki/Lifesteal)<br>`lifesteal` | Heals the attacker by the damage of the chosen types that the activity's targets take, up to the hit points each target actually lost. | activity |
+| [Lifesteal](../wiki/Lifesteal)<br>`lifesteal` | Heals the attacker by a percentage of the damage dealt, or by a formula per target. | activity, item, effect |
 | [Move Targets](../wiki/Move-Targets)<br>`moveTargets` | Lets each target of the activity, or its user, move once the roll finishes, without provoking opportunity attacks. | activity |
 | [Pack Tactics](../wiki/Pack-Tactics)<br>`packTactics` | Grants advantage on attack rolls against a target that is near one of the attacker's allies. | effect, activity, item |
 | [Prevent Death](../wiki/Prevent-Death)<br>`preventDeath` | Offers to use this item when a hit would drop a creature from above 0 hit points to 0, and keeps it above 0 instead. | item |
@@ -114,6 +114,8 @@ Generic macros are configurable automations that any item, activity or effect ca
 | [Roll Modifier](../wiki/Roll-Modifier)<br>Check Modifier: `checkModifier`<br>Save Modifier: `saveModifier`<br>Skill Modifier: `skillModifier`<br>Tool Modifier: `toolModifier` | Adds dice modifiers to the d20 of a roll, with one variant each for ability checks, saving throws, skill checks and tool checks. | effect, item |
 | [Contested Check](../wiki/Contested-Check)<br>`contestedCheck` | Rolls a skill or ability check for the user and sets the activity's check DC to the result, so targets contest it with the activity's own check. | activity |
 | [Context Advantage](../wiki/Context-Advantage)<br>`contextAdvantage` | Offers advantage as a roll option on the chosen ability checks, saving throws, skill checks and tool checks. | effect, item |
+| [Parry (Defensive Reaction)](../wiki/Parry-Defensive-Reaction-)<br>`defensiveReaction` | Adds the bonus to AC against an attack that would hit the owner or a nearby creature, as a reaction. | activity |
+| [Force Hit](../wiki/Force-Hit)<br>`forceHit` | Offers to turn the owner's missed attack into a hit. | effect, item |
 | [Heroic Inspiration](../wiki/Heroic-Inspiration)<br>`heroicInspiration` | Gives Heroic Inspiration to the activity's user or its targets. | activity |
 | [Hit Dice Formula](../wiki/Hit-Dice-Formula)<br>`hitDice` | Modifies the hit dice formula. | effect, item |
 | [Sunlight Sensitivity](../wiki/Sunlight-Sensitivity)<br>`sunlightSensitivity` | Gives disadvantage on attacks and the chosen checks and saves while the owner's token stands in the chosen light, and lowers the covered passive scores by 5. | effect, item |
@@ -130,11 +132,12 @@ Generic macros are configurable automations that any item, activity or effect ca
 | Generic | Description | Bound on |
 | --- | --- | --- |
 | [Additional Targets](../wiki/Additional-Targets)<br>`additionalTargets` | Prompts to add nearby tokens as extra targets when an item matching certain criteria is used. | item |
+| [Attack With Weapon](../wiki/Attack-With-Weapon)<br>`attackWithWeapon` | After the activity is used, its user attacks the first target with an equipped weapon that reaches it. | activity |
 | [Aura Designation](../wiki/Aura-Designation)<br>`auraDesignation` | When the spell's first activity is used, prompts the caster for creatures its aura leaves unaffected. | item |
 | [Extra Attack](../wiki/Extra-Attack)<br>`extraAttack` | After the activity is used, splits a number of attacks with another item on the actor among enemies within that item's range. | activity |
 | [Multi Single Target](../wiki/Multi-Single-Target)<br>`multiSingleTarget` | Splits a rolled number of single-target attacks among the activity's targets and rolls the attack activity once per attack. | item |
 | [Redirect Attack](../wiki/Redirect-Attack)<br>`redirectAttack` | Offers to redirect an attack against the item's owner to another nearby creature by using the item. | item |
-| [Target Creature Types](../wiki/Target-Creature-Types)<br>`targetCreatureTypes` | Removes targets that fail the configured filters before the activity rolls, such as creature type, size or challenge rating. | activity, item |
+| [Target Creature Types](../wiki/Target-Creature-Types)<br>`targetCreatureTypes` | Removes targets that fail the configured filters before the activity rolls. | activity, item |
 
 ## Uses
 
@@ -142,19 +145,22 @@ Generic macros are configurable automations that any item, activity or effect ca
 | --- | --- | --- |
 | [Item Recovery](../wiki/Item-Recovery)<br>`itemRecovery` | Gives another item on the actor an extra uses recovery entry through an enchantment. | item |
 | [Restore Uses](../wiki/Restore-Uses)<br>`restoreUses` | Controls when this item's restore activity can be used, and offers to run it when another activity needs a use and none remain. | item |
+| [Scaling Picker](../wiki/Scaling-Picker)<br>`scalingPicker` | Replaces the system's scaling dialog with a picker that shows what each choice costs and rolls. | activity, item |
 | [Special Item Use](../wiki/Special-Item-Use)<br>`specialItemUse` | Uses an activity from another of the user's items on the same targets once the roll finishes. | activity |
 | [Stored Item](../wiki/Stored-Item)<br>`storedItem` | When the item is used, creates the item or creatures it stores, such as the contents of a patch or card. | item |
-| [Use on Death](../wiki/Use-on-Death)<br>`useOnDeath` | Uses this item when its owner gains one of the chosen statuses. | item |
-| [Use on Event](../wiki/Use-on-Event)<br>`useOnEvent` | Uses the activity after a rest, at the start or end of its owner's turn, on initiative, after its owner uses another item, when a nearby creature ends its turn, or after its owner takes damage, optionally at least Damage Threshold without dropping to 0 hit points. | activity |
+| [Use on Death](../wiki/Use-on-Death)<br>`useOnDeath` | Uses this item when its owner gains a chosen status or drops to 0 Hit Points. | item, effect |
+| [Use on Event](../wiki/Use-on-Event)<br>`useOnEvent` | Uses the activity on the chosen events: rests, turn start or end, initiative, another item's use, a nearby creature's attack or turn end, or damage taken. | activity |
 
 ## Utility
 
 | Generic | Description | Bound on |
 | --- | --- | --- |
 | [Action Dismissal](../wiki/Action-Dismissal)<br>`actionDismissal` | Deletes the item once it is used. | item |
+| [Cast as Bonus Action](../wiki/Cast-as-Bonus-Action)<br>`castAsBonusAction` | Offers to cast the owner's action spells with a Bonus Action instead. | effect, item |
 | [Choose Automation Variant](../wiki/Choose-Automation-Variant)<br>`chooseAutomationVariant` | Some features offer a one-time choice of several different abilities, but content modules provide the item under one identifier. | item |
 | [Remove DDBI Extras](../wiki/Remove-DDBI-Extras)<br>`removeDDBIExtras` | Deletes items from the specified list of identifiers when the attached item is munched, catkitted or added to a character. | item |
 | [Remove Region](../wiki/Remove-Region)<br>`removeRegion` | Deletes the effect at the next turn change in combat. | effect |
+| [Sense Creatures](../wiki/Sense-Creatures)<br>`senseCreatures` | Reports and marks creatures of the chosen types within range. | activity, effect |
 | [Skill Ability](../wiki/Skill-Ability)<br>`skillAbility` | Checks with the selected skills use whichever selected ability gives the highest modifier, counting ability check bonuses. | item |
-| [Spell Slot Recovery](../wiki/Spell-Slot-Recovery)<br>`spellSlotRecovery` | Lets the user pick expended spell slots to recover once the activity's roll finishes, up to a total number of slot levels and no higher than a maximum slot level. | activity |
+| [Spell Slot Recovery](../wiki/Spell-Slot-Recovery)<br>`spellSlotRecovery` | Recovers expended spell slots chosen by the user, up to a maximum slot level. | activity |
 | [Unique Effect](../wiki/Unique-Effect)<br>`uniqueEffect` | Removes other effects with this effect's identifier when it is created. | effect |

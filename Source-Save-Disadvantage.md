@@ -3,17 +3,24 @@
 
 # Source Save Disadvantage
 
-The effect's bearer has disadvantage on its next save against a spell from the creature that applied the effect. The
-effect then ends.
+Gives the bearer disadvantage on saves against the applier's spells or Channel Divinity.
 
 | Identifier | Bound on | Runs on |
 | --- | --- | --- |
 | `sourceSaveDisadvantage` | effect | `targetPreambleComplete` |
 
+## Options
+
+| Option | Type | Default | Description |
+| --- | --- | --- | --- |
+| **Persistent**<br>`persistent` | On/Off | Off | The effect stays after the first save it affects. |
+| **Channel Divinity**<br>`channelDivinity` | On/Off | Off | Saves against the source's Channel Divinity also have disadvantage. |
+| **Spell Classes**<br>`sourceClasses` | Text |  | Only trigger for spells from these comma-separated class identifiers. |
+
 ## Used by
 
-<details><summary>1 CPR item</summary>
+<details><summary>2 CPR items</summary>
 
-[Eldritch Strike (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Eldritch_Strike_swMlEQc4TUtz8QqZ.json)
+[Elder Champion (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Elder_Champion_Ofz6LVIgAqY8Lhuo.json), [Eldritch Strike (All)](https://github.com/chrisk123999/chris-premades/blob/main/packData/cpr-features-2024/Eldritch_Strike_swMlEQc4TUtz8QqZ.json)
 
 </details>
